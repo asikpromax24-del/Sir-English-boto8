@@ -300,7 +300,7 @@ async function groqChat(env, messages, { maxTokens = 450, temperature = 0.5, jso
   if (!env.GROQ_API_KEY) throw new Error("GROQ_API_KEY is not configured.");
   const models = [
     env.CHAT_MODEL || "openai/gpt-oss-120b",
-    "llama-3.1-8b-instant",
+    "openai/gpt-oss-120b",
   ].filter((m, i, a) => m && a.indexOf(m) === i);
   let lastErr = "";
   for (const model of models) {
