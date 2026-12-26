@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Sir English AI v8 — Complete Galaxy Academy</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="galaxy.css" />
+<style>:root{--maya-img:url("data:image/jpeg;base64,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");} .maya-ava,.m-ava,.coach-ava,.chat-ava{background-image:var(--maya-img)!important;background-size:cover!important;background-position:center!important;color:transparent!important;overflow:hidden;} .maya-ava img,.m-ava img,.coach-ava img,.chat-ava img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;}</style>
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="brand" data-nav="home">
+      <div class="logo-box" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <defs>
+            <linearGradient id="lA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3b82f6"/>
+              <stop offset="55%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#ec4899"/>
+            </linearGradient>
+            <linearGradient id="lB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fde68a"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lA)"/>
+          <path d="M32 14L8 25l24 11 18-8.2V39h4V25L32 14Z" fill="url(#lB)"/>
+          <path d="M17 34v8c0 3.2 6.7 7 15 7s15-3.8 15-7v-8l-15 6.8L17 34Z" fill="#fff" opacity=".95"/>
+        </svg>
+      </div>
+      <div class="brand-txt">
+        <div class="brand-title">Sir English <span class="grad-ai">AI</span></div>
+        <div class="brand-sub">Your Personal AI English Academy</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="pill-btn" id="langBtn" type="button">🌐 <span id="langLbl">EN</span></button>
+      <button class="pill-btn" id="syncBtn" type="button">⟳ Sync</button>
+      <button class="pro-pill" id="proBtn" type="button">👑 Pro</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+  <aside class="sidebar" aria-label="Course & Feature Navigation">
+    <div class="sb-lbl">Core Learning</div>
+    <button class="sb-btn active" data-nav="home" type="button"><span>🏠</span> Home</button>
+    <button class="sb-btn" data-nav="path" type="button"><span>🗺️</span> Course Path</button>
+    <button class="sb-btn" data-nav="coach" type="button"><span>💬</span> Coach Maya <span class="sb-badge">AI</span></button>
+    <button class="sb-btn" data-nav="studio" type="button"><span>✨</span> Practice Studio</button>
+    <div class="sb-lbl">Full Curriculum</div>
+    <button class="sb-btn" data-nav="academy" type="button"><span>🎓</span> 36-Module Academy <span class="sb-badge">PRO</span></button>
+    <button class="sb-btn" data-nav="grammar" type="button"><span>✏️</span> Grammar Hub</button>
+    <button class="sb-btn" data-nav="accent" type="button"><span>🗣️</span> Accent Lab</button>
+    <button class="sb-btn" data-nav="voice" type="button"><span>🎙️</span> Voice Pro</button>
+    <div class="sb-lbl">Career &amp; Tools</div>
+    <button class="sb-btn" data-nav="capstone" type="button"><span>🏆</span> Capstone &amp; Portfolio</button>
+    <button class="sb-btn" data-nav="exams" type="button"><span>📝</span> Exams &amp; Placement</button>
+    <button class="sb-btn" data-nav="tools" type="button"><span>🧰</span> Lab, Vocab &amp; Tools</button>
+  </aside>
+  <main class="container">
+    <!-- ============ SCREEN 1: HOME ============ -->
+    <section id="scr-home" class="screen active">
+      <div class="hero-greet">
+        <div class="greet-row">
+          <span class="greet-tag" id="greetTime">Good Evening 👋✨</span>
+          <span class="level-chip" id="homeLvlChip">🔥 Level A1 • Beginner</span>
+        </div>
+        <h1 class="hero-h1">Welcome back,<br><span class="grad-cyan">keep learning!</span></h1>
+        <p class="hero-sub">Your next step in English is waiting for you. • আপনার ইংরেজি যাত্রা এগিয়ে চলুক</p>
+      </div>
+
+      <!-- CEFR Progress Hero Card -->
+      <div class="glass hero-card">
+        <div class="hero-card-left">
+          <div class="eyebrow">CEFR LEVEL</div>
+          <div class="cefr-big" id="hCefr">A1</div>
+          <div class="goal-line">Daily Goal <b id="hMinGoal">0</b> / <b id="hGoalTarget">15</b> min</div>
+          <div class="prog-track"><i id="hGoalBar" style="width:12%"></i></div>
+          <div class="mini-pill" id="hDonePill">0 of 10 topics completed</div>
+        </div>
+        <div class="ring-wrap">
+          <div class="ring" id="hRing" style="--pct:0">
+            <div class="ring-inner">
+              <strong id="hPct">0%</strong>
+              <span>goal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Glowing Stat Tiles -->
+      <div class="stats-3">
+        <div class="stat-tile amber">
+          <div class="st-ico">🔥</div>
+          <div class="st-val" id="hStreak">0</div>
+          <div class="st-lbl">Streak</div>
+          <div class="st-sub">Keep it going!</div>
+        </div>
+        <div class="stat-tile gold">
+          <div class="st-ico">⚡</div>
+          <div class="st-val" id="hXp">0</div>
+          <div class="st-lbl">XP</div>
+          <div class="st-sub">Earn as you learn</div>
+        </div>
+        <div class="stat-tile cyan">
+          <div class="st-ico">⏱</div>
+          <div class="st-val"><span id="hMin">0</span><small>m</small></div>
+          <div class="st-lbl">Today</div>
+          <div class="st-sub">Practice today</div>
+        </div>
+      </div>
+
+      <!-- Continue Course Banner -->
+      <button class="continue-banner" id="continueBtn" type="button">
+        <span class="cb-play">▶</span>
+        <span class="cb-txt">
+          <strong>Continue Course</strong>
+          <small id="continueSub">Greetings • Lesson 1 of 4 • কোর্স চালিয়ে যান</small>
+        </span>
+        <span class="cb-arr">›</span>
+      </button>
+
+      <!-- 2x2 Action Grid -->
+      <div class="grid-2">
+        <button class="act-card indigo" data-nav="coach" type="button">
+          <span class="ac-ico">💬</span>
+          <span class="ac-txt"><strong>Talk to Maya</strong><small>মায়ার সাথে কথা বলুন</small></span>
+          <span class="ac-arr">›</span>
+        </button>
+        <button class="act-card blue" data-studio="listening" type="button">
+          <span class="ac-ico">🎧</span>
+          <span class="ac-txt"><strong>Listen</strong><small>শুনুন</small></span>
+          <span class="ac-arr">›</span>
+        </button>
+        <button class="act-card purple" data-studio="speaking" type="button">
+          <span class="ac-ico">🎙️</span>
+          <span class="ac-txt"><strong>Speak</strong><small>কথা বলুন</small></span>
+          <span class="ac-arr">›</span>
+        </button>
+        <button class="act-card teal" data-nav="studio" type="button">
+          <span class="ac-ico">🎯</span>
+          <span class="ac-txt"><strong>Practice</strong><small>অনুশীলন করুন</small></span>
+          <span class="ac-arr">›</span>
+        </button>
+      </div>
+
+      <!-- English Course Topics Preview -->
+      <div class="sec-head">
+        <div>
+          <h2>🎓 English Course Topics</h2>
+          <small>কোর্সের বিষয়সমূহ (10 Core Topics • 36 Pro Modules)</small>
+        </div>
+        <button class="link-btn" data-nav="path" type="button">View all ›</button>
+      </div>
+      <div class="topic-mini-grid" id="homeTopicsGrid"></div>
+
+      <!-- Full-width Talk to Maya Bar -->
+      <button class="maya-bar" data-nav="coach" type="button">
+        <span>🔊</span>
+        <strong>Talk to Maya • মায়ার সাথে কথা বলুন</strong>
+        <span class="mb-arr">→</span>
+      </button>
+
+      <!-- Today's Plan Quick Tiles -->
+      <div class="sec-head">
+        <div><h2>Today's Plan • আজকের প্ল্যান</h2></div>
+        <button class="link-btn" id="openPlanBtn" type="button">Edit ›</button>
+      </div>
+      <div class="quick-plan-grid">
+        <button class="qp-tile" data-studio="speaking" type="button"><span>🎙️</span><b>Speaking</b></button>
+        <button class="qp-tile" data-pro="vocab" type="button"><span>📚</span><b>Vocab</b></button>
+        <button class="qp-tile" data-pro="mistakes" type="button"><span>📝</span><b>Mistakes</b></button>
+        <button class="qp-tile" data-pro="placement" type="button"><span>🧭</span><b>CEFR Test</b></button>
+        <button class="qp-tile" data-pro="portfolio" type="button"><span>🏆</span><b>Portfolio</b></button>
+        <button class="qp-tile" data-studio="writing" type="button"><span>✍️</span><b>Writing</b></button>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 2: COURSE TOPICS (PATH) ============ -->
+    <section id="scr-path" class="screen">
+      <div class="path-hero glass">
+        <div class="path-hero-txt">
+          <span class="greet-tag">Good Evening 👋✨</span>
+          <h1 class="hero-h1">Your Course<br><span class="grad-cyan">Topics</span></h1>
+          <p class="hero-sub">Learn step by step • ধাপে ধাপে শিখুন • প্রতিদিন একটু করে এগিয়ে যান</p>
+        </div>
+        <div class="maya-float">
+          <div class="maya-avatar" aria-hidden="true"><img src="data:image/jpeg;base64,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" alt="Coach Maya" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block"/></div>
+          <div class="maya-bubble">
+            <b>Coach Maya</b> <span class="badge-ai">AI Teacher</span>
+            <p>Ready to practice today? চলুন, আজ একটি নতুন টপিক শুরু করি!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass course-prog-card">
+        <div class="cp-left">
+          <div class="eyebrow">COURSE PROGRESS</div>
+          <h2 id="pLevelTitle">A1 Beginner</h2>
+          <div class="cp-meta">📘 10 Topics • 40 Lessons • 120 min</div>
+          <div class="prog-track"><i id="pBar" style="width:10%"></i></div>
+          <div class="cp-sub" id="pCount">0 of 10 topics completed</div>
+        </div>
+        <div class="ring-wrap">
+          <div class="ring" id="pRing" style="--pct:0">
+            <div class="ring-inner"><strong id="pPct">0%</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="chips" id="topicFilters">
+        <button class="chip active" data-cat="all" type="button">All Topics ✨</button>
+        <button class="chip" data-cat="Speaking" type="button">Speaking</button>
+        <button class="chip" data-cat="Grammar" type="button">Grammar</button>
+        <button class="chip" data-cat="Vocabulary" type="button">Vocabulary</button>
+        <button class="chip" data-cat="Daily English" type="button">Daily English</button>
+        <button class="chip" data-cat="Career" type="button">Career</button>
+      </div>
+
+      <div class="topic-list" id="topicsList"></div>
+
+      <!-- Certificate Banner -->
+      <div class="cert-banner">
+        <span class="cert-ico">🏆</span>
+        <div class="cert-txt">
+          <strong>Keep Going!</strong>
+          <small>Complete all 10 topics and earn your A1 Certificate • সব টপিক শেষ করে সার্টিফিকেট পান!</small>
+        </div>
+        <button class="btn-white" id="openAcademyBtn" type="button">36 Pro Modules →</button>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 3: COACH MAYA ============ -->
+    <section id="scr-coach" class="screen">
+      <div class="glass maya-header">
+        <div class="maya-av-lg">M<span class="online-dot"></span></div>
+        <div class="mh-info">
+          <div class="mh-name">Coach Maya <span class="verified">✔</span></div>
+          <div class="mh-sub">Your Personal AI English Teacher • ইংরেজি ও বাংলায় কথা বলুন</div>
+          <div class="online-pill">● Online • Always here to help</div>
+        </div>
+        <div class="mh-stats">
+          <div>🔥 <b id="cStreak">0</b></div>
+          <div>⚡ <b id="cXp">0</b></div>
+          <div>🎯 <b id="cCefr">A1</b></div>
+        </div>
+      </div>
+
+      <div class="chat-feed" id="chatFeed">
+        <div class="msg ai">
+          <div class="m-av">M</div>
+          <div class="m-body">
+            <strong>Hi! I'm Maya 👋</strong>
+            <p>Ask me anything, let's continue your English journey together!</p>
+            <p class="m-bn">হাই! আমি মায়া 👋 যেকোনো কিছু জিজ্ঞাসা করো, চলো একসাথে ইংরেজি শিখি!</p>
+            <button class="speak-mini" data-speak="Hi! I am Maya. Ask me anything, let's continue your English journey together!" type="button">🔊 Listen</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Colorful Coach Action Tiles -->
+      <div class="coach-tools">
+        <button class="ct-tile t-blue" data-prompt="Let's start a friendly English speaking conversation." type="button"><span>💬</span><b>Talk</b><small>কথা</small></button>
+        <button class="ct-tile t-indigo" id="coachListenBtn" type="button"><span>🎧</span><b>Listen</b><small>শোনো</small></button>
+        <button class="ct-tile t-teal" id="coachSpeakBtn" type="button"><span>🎙️</span><b>Speak</b><small>বলো</small></button>
+        <button class="ct-tile t-pink" data-prompt="Correct my sentence: Yesterday I go to market and buyed some apples." type="button"><span>✍️</span><b>Fix</b><small>বাক্য ঠিক</small></button>
+        <button class="ct-tile t-amber" data-prompt="Teach me 3 useful daily English words with Bengali meanings and examples." type="button"><span>💡</span><b>Words</b><small>নতুন শব্দ</small></button>
+        <button class="ct-tile t-green" data-prompt="Translate this to natural English and explain in Bengali: আমি প্রতিদিন ইংরেজি চর্চা করতে চাই।" type="button"><span>🌐</span><b>Translate</b><small>অনুবাদ</small></button>
+      </div>
+
+      <!-- Chat Composer -->
+      <div class="composer glass">
+        <button class="mic-btn" id="micBtn" type="button" title="Tap to speak">🎙️</button>
+        <input id="chatInput" type="text" placeholder="Message Maya in English or বাংলা..." autocomplete="off" />
+        <button class="send-btn" id="sendBtn" type="button">➤</button>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 4: PRACTICE STUDIO ============ -->
+    <section id="scr-studio" class="screen">
+      <div class="studio-hero glass">
+        <span class="eyebrow-pill">✨ PRACTICE &amp; STUDIO</span>
+        <h1 class="hero-h1">Practice <span class="grad-cyan">Studio</span></h1>
+        <p class="hero-sub">Speak, write, listen and improve — designed for Bengali learners. • স্মার্ট AI টুলস দিয়ে অনুশীলন করুন।</p>
+        <div class="sh-btns">
+          <button class="btn-white" id="stStartSpeak" type="button">Continue Practice →</button>
+          <button class="btn-glass" data-pro="placement" type="button">CEFR Test</button>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2>Practice Modes • অনুশীলনের ধরন</h2>
+      </div>
+      <div class="modes-grid">
+        <button class="mode-card mc-blue" data-studio="speaking" type="button"><span class="mc-ico">🎙️</span><span class="pop-tag">Popular</span><strong>Speaking</strong><small>কথা বলা • 5 min</small></button>
+        <button class="mode-card mc-amber" data-pro="vocab" type="button"><span class="mc-ico">📚</span><strong>Vocabulary</strong><small>শব্দভাণ্ডার • 4 min</small></button>
+        <button class="mode-card mc-indigo" data-studio="grammar" type="button"><span class="mc-ico">✏️</span><strong>Grammar</strong><small>গ্রামার • 6 min</small></button>
+        <button class="mode-card mc-teal" data-studio="listening" type="button"><span class="mc-ico">🎧</span><strong>Listening</strong><small>শোনা • 5 min</small></button>
+        <button class="mode-card mc-pink" data-studio="writing" type="button"><span class="mc-ico">📝</span><strong>Writing</strong><small>লেখা • 7 min</small></button>
+        <button class="mode-card mc-purple" data-studio="pronunciation" type="button"><span class="mc-ico">🗣️</span><strong>Pronunciation</strong><small>উচ্চারণ • 5 min</small></button>
+        <button class="mode-card mc-green" data-studio="reading" type="button"><span class="mc-ico">📖</span><strong>Reading</strong><small>পড়া • 6 min</small></button>
+        <button class="mode-card mc-cyan" data-studio="shadowing" type="button"><span class="mc-ico">🔁</span><strong>Shadowing</strong><small>ছায়া অনুসরণ • 5 min</small></button>
+      </div>
+
+      <div class="sec-head">
+        <h2>✨ AI Studio • স্টুডিও</h2>
+      </div>
+      <div class="studio-split">
+        <!-- Speaking Studio -->
+        <div class="glass st-box">
+          <div class="st-box-head">
+            <strong>🎙️ Speaking Studio</strong>
+            <span class="live-tag">● Live AI</span>
+          </div>
+          <div class="waveform" id="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <button class="orb-btn" id="studioMicBtn" type="button">🎙️</button>
+          <div class="st-cap" id="studioCap">Tap to start speaking • কথা বলতে ট্যাপ করুন</div>
+          <div class="st-actions">
+            <button class="pill-btn" id="studioListenBtn" type="button">▶ Listen</button>
+            <button class="btn-grad" id="studioFeedbackBtn" type="button">✨ AI Feedback</button>
+          </div>
+          <div class="st-out" id="studioOut"></div>
+        </div>
+
+        <!-- Photo / Text / Grammar Analyzer -->
+        <div class="glass st-box">
+          <div class="st-box-head">
+            <strong>📄 Text &amp; Photo Analysis</strong>
+            <span class="badge-ai">AI</span>
+          </div>
+          <textarea id="anInput" class="an-textarea" rows="3" placeholder="Paste any English sentence or paragraph to explain in Bengali, fix grammar, or generate a quiz..."></textarea>
+          <label class="file-drop">
+            <input type="file" id="anFile" accept="image/*,.txt,.pdf" hidden />
+            <span>📁 Choose Photo / Text file (optional)</span>
+          </label>
+          <div class="st-actions">
+            <button class="pill-btn" id="anFixBtn" type="button">✅ Fix</button>
+            <button class="pill-btn" id="anExplainBtn" type="button">🇧🇩 বাংলা</button>
+            <button class="btn-grad" id="anQuizBtn" type="button">🎯 Quiz</button>
+          </div>
+          <div class="st-out" id="anOut"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 5: 36-MODULE ACADEMY ============ -->
+    <section id="scr-academy" class="screen">
+      <div class="hero-greet">
+        <div class="greet-row">
+          <span class="greet-tag">🎓 FULL CURRICULUM • ৩৬ মডিউল</span>
+          <span class="kv-pill" id="acKvBadge">⟳ Connecting KV...</span>
+        </div>
+        <h1 class="hero-h1">Academy <span class="grad-cyan">36 Modules</span></h1>
+        <p class="hero-sub">288 Lessons &amp; 720 Quizzes synced directly from your Cloudflare Worker KV backend.</p>
+      </div>
+      <div class="glass hero-card" style="padding:16px 20px;margin-bottom:14px">
+        <div>
+          <div class="eyebrow">ADAPTIVE STATUS</div>
+          <div style="font-size:15px;font-weight:700;color:#fff;margin-top:4px" id="acSummary">Loading curriculum overview...</div>
+          <small style="color:#94a3b8" id="acAdaptive">Select any course track below to open unlocked modules, lessons &amp; quizzes.</small>
+        </div>
+        <button class="btn-sm pri" id="acRefreshBtn" type="button">⟳ Refresh</button>
+      </div>
+      <div class="course-tabs" id="acCourseTabs"></div>
+      <div class="mod-grid" id="acModGrid"></div>
+    </section>
+
+    <!-- ============ SCREEN 6: GRAMMAR HUB ============ -->
+    <section id="scr-grammar" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">✏️ GRAMMAR HUB • গ্রামার হাব</span>
+        <h1 class="hero-h1">Master <span class="grad-cyan">English Grammar</span></h1>
+        <p class="hero-sub">Clear rules, Bengali explanations, examples &amp; instant quizzes.</p>
+      </div>
+      <div class="feat-grid" id="grammarGrid"></div>
+    </section>
+
+    <!-- ============ SCREEN 7: ACCENT & PRONUNCIATION LAB ============ -->
+    <section id="scr-accent" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">🗣️ ACCENT LAB • উচ্চারণ ল্যাব</span>
+        <h1 class="hero-h1">Bangla → English <span class="grad-cyan">Accent Lab</span></h1>
+        <p class="hero-sub">Fix common pronunciation traps (V↔B, F↔P, S↔SH, TH, W↔V, sk/sp/st).</p>
+      </div>
+      <div class="glass st-box" style="margin-bottom:14px">
+        <div class="st-box-head">
+          <strong>🎙️ Read Aloud Challenge</strong>
+          <span class="live-tag" id="accPairBadge">Practice</span>
+        </div>
+        <div style="font-size:20px;font-weight:800;color:#fff;text-align:center;margin:10px 0" id="accSentence">I said "ban" — not "van".</div>
+        <div class="st-actions">
+          <button class="pill-btn" id="accListenBtn" type="button">🔊 Listen</button>
+          <button class="btn-grad" id="accRecBtn" type="button">🎙️ Check My Voice</button>
+          <button class="pill-btn" id="accNextBtn" type="button">Next ›</button>
+        </div>
+        <div class="st-out" id="accOut"></div>
+      </div>
+      <div class="feat-grid" id="accentGrid"></div>
+    </section>
+
+    <!-- ============ SCREEN 8: VOICE PRO ============ -->
+    <section id="scr-voice" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">🎙️ VOICE PRO • রিয়েল-টাইম ভয়েস</span>
+        <h1 class="hero-h1">Voice Pro <span class="grad-cyan">Roleplay</span></h1>
+        <p class="hero-sub">Speak with AI via Whisper transcription or browser mic, then get instant grading.</p>
+      </div>
+      <div class="glass st-box">
+        <div class="v8-row" style="margin-top:0">
+          <select id="vpCourse" class="v8-select" style="flex:1;min-width:140px">
+            <option value="communication">Communication</option>
+            <option value="networking">Networking</option>
+            <option value="industry">Industry Intelligence</option>
+          </select>
+          <select id="vpLevel" class="v8-select" style="flex:1;min-width:120px">
+            <option value="A1">A1 Beginner</option>
+            <option value="A2">A2 Elementary</option>
+            <option value="B1" selected>B1 Intermediate</option>
+            <option value="B2">B2 Upper-Int</option>
+            <option value="C1">C1 Advanced</option>
+          </select>
+        </div>
+        <input id="vpScenario" class="v8-input" style="margin-top:8px" placeholder="Scenario (e.g., Job Interview, Client Pitch, Hotel Check-in)" value="Job Interview Introduction" />
+        <div class="st-actions" style="margin-top:12px">
+          <button class="btn-grad" id="vpMicBtn" type="button">🎙️ Record (Whisper / Mic)</button>
+          <button class="pill-btn" id="vpSendBtn" type="button">➤ Send Turn</button>
+          <button class="pill-btn" id="vpAssessBtn" type="button">📊 Assess Session</button>
+        </div>
+        <textarea id="vpText" class="v8-textarea" style="margin-top:10px" placeholder="Your spoken words appear here (or type manually)..."></textarea>
+        <div class="v8-out" id="vpChatOut">Voice Pro ready. Start speaking or type a message to begin roleplay!</div>
+        <div class="v8-out" id="vpHistOut" style="margin-top:10px;border-color:rgba(139,92,246,.3)"></div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 9: CAPSTONE & PORTFOLIO ============ -->
+    <section id="scr-capstone" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">🏆 CAPSTONE &amp; PORTFOLIO</span>
+        <h1 class="hero-h1">Real-World <span class="grad-cyan">Projects</span></h1>
+        <p class="hero-sub">Build career-ready English projects &amp; save your writing portfolio to Cloudflare KV.</p>
+      </div>
+      <div class="studio-split">
+        <div class="glass st-box">
+          <div class="st-box-head"><strong>🚀 Capstone Projects</strong><span class="badge-ai">KV</span></div>
+          <input id="cpCompany" class="v8-input" placeholder="Company / Project name (e.g., GrameenTech)" />
+          <input id="cpIndustry" class="v8-input" style="margin-top:8px" placeholder="Industry (e.g., Software, Banking, Textiles)" />
+          <button class="btn-grad" id="cpCreateBtn" style="margin-top:10px;width:100%" type="button">+ Create Capstone Project</button>
+          <div id="cpList" style="margin-top:12px"></div>
+        </div>
+        <div class="glass st-box">
+          <div class="st-box-head"><strong>📂 Academic Portfolio</strong><span class="badge-ai">KV</span></div>
+          <input id="pfTitle" class="v8-input" placeholder="Title (e.g., Self Intro Essay)" />
+          <textarea id="pfContent" class="v8-textarea" style="margin-top:8px" placeholder="Paste your essay, email, or speaking script..."></textarea>
+          <button class="btn-grad" id="pfSaveBtn" style="margin-top:10px;width:100%" type="button">+ Save to Portfolio</button>
+          <div id="pfList" style="margin-top:12px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 10: EXAMS & PLACEMENT ============ -->
+    <section id="scr-exams" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">📝 EXAMS &amp; PLACEMENT</span>
+        <h1 class="hero-h1">CEFR <span class="grad-cyan">Placement &amp; Mock</span></h1>
+        <p class="hero-sub">Find your real English level (A1–C1) and practice IELTS/Career writing.</p>
+      </div>
+      <div class="studio-split">
+        <div class="glass st-box">
+          <div class="st-box-head"><strong>🎯 Official CEFR Placement</strong><span class="live-tag">A1–C1</span></div>
+          <div id="exPlaceBox"><button class="btn-grad" id="exLoadPlaceBtn" type="button">Start Placement Test →</button></div>
+        </div>
+        <div class="glass st-box">
+          <div class="st-box-head"><strong>🧾 IELTS / Writing Mock</strong><span class="badge-ai">AI Grade</span></div>
+          <div style="font-size:12.5px;color:#cbd5e1;margin-bottom:8px">Topic: <b>Why is learning English important for your career in Bangladesh?</b> (Write 3–6 sentences)</div>
+          <textarea id="exMockInput" class="v8-textarea" placeholder="Write your response in English..."></textarea>
+          <button class="btn-grad" id="exMockBtn" style="margin-top:10px;width:100%" type="button">✨ Grade with AI</button>
+          <div class="v8-out" id="exMockOut" style="display:none"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 11: TOOLS, VOCAB, MISTAKES, PLAN & LEADERBOARD ============ -->
+    <section id="scr-tools" class="screen">
+      <div class="hero-greet">
+        <span class="greet-tag">🧰 LAB &amp; TOOLS • সব টুলস</span>
+        <h1 class="hero-h1">Smart <span class="grad-cyan">AI Toolkit</span></h1>
+        <p class="hero-sub">Translator, Corrector, Email/CV Writer, Daily Mission, Vocab SRS, Mistakes &amp; Leaderboard.</p>
+      </div>
+      <div class="course-tabs" id="toolsTabs">
+        <button class="chip active" data-tool="translate" type="button">🌐 Translate</button>
+        <button class="chip" data-tool="correct" type="button">✅ Corrector</button>
+        <button class="chip" data-tool="writer" type="button">✉️ Email/CV</button>
+        <button class="chip" data-tool="vocab" type="button">📚 Vocab SRS</button>
+        <button class="chip" data-tool="mistakes" type="button">📝 Mistakes</button>
+        <button class="chip" data-tool="plan" type="button">🎯 Daily Plan</button>
+        <button class="chip" data-tool="leader" type="button">🏅 Leaderboard</button>
+      </div>
+      <div class="glass st-box" id="toolsBody"></div>
+    </section>
+  </main>
+  </div>
+
+  <!-- Bottom Navigation Bar (Mobile) -->
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-nav="home" type="button"><span>🏠</span><small>Home</small></button>
+    <button class="nav-item" data-nav="path" type="button"><span>🗺️</span><small>Path</small></button>
+    <button class="nav-item" data-nav="coach" type="button"><span>🎙️</span><small>Coach</small></button>
+    <button class="nav-item" data-nav="academy" type="button"><span>🎓</span><small>36 Mod</small></button>
+    <button class="nav-item" data-nav="studio" type="button"><span>✨</span><small>Studio</small></button>
+    <button class="nav-item" id="navMoreBtn" type="button"><span>☰</span><small>More</small></button>
+  </nav>
+
+  <!-- Modal: Lesson / Quiz / Pro Hub -->
+  <div id="modal" class="modal-backdrop" hidden>
+    <div class="modal-card glass">
+      <div class="modal-head">
+        <h3 id="modalTitle">Title</h3>
+        <button class="modal-close" id="modalClose" type="button">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="galaxy.js"></script>
+</body>
+</html>
