@@ -1,4 +1,4 @@
-```javascript
+javascript
 /**
  * SIR ENGLISH AI — Complete Cloudflare Workers Backend (KV-Only, Zero D1/SQL Needed)
  * Preserves all 36 Academy modules (EN + BN + quizzes), Coach Maya, Voice Pro,
