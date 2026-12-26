@@ -1,3 +1,4 @@
+```javascript
 /**
  * SIR ENGLISH AI — Complete Cloudflare Workers Backend (KV-Only, Zero D1/SQL Needed)
  * Preserves all 36 Academy modules (EN + BN + quizzes), Coach Maya, Voice Pro,
@@ -299,12 +300,19 @@ function publicModulePayload(course, modNum, prog) {
 async function groqChat(env, messages, { maxTokens = 450, temperature = 0.5, jsonMode = false } = {}) {
   if (!env.GROQ_API_KEY) throw new Error("GROQ_API_KEY is not configured.");
   const models = [
-    env.CHAT_MODEL || "openai/gpt-oss-120b",
+    env.CHAT_MODEL || "openai/gpt-oss-20b",
+    "openai/gpt-oss-20b",
     "openai/gpt-oss-120b",
   ].filter((m, i, a) => m && a.indexOf(m) === i);
   let lastErr = "";
   for (const model of models) {
-    const payload = { model, messages, max_tokens: maxTokens, temperature };
+    const payload = {
+      model,
+      messages,
+      max_tokens: Math.max(maxTokens, 700),
+      temperature,
+      ...(model.startsWith("openai/gpt-oss") ? { reasoning_effort: "low" } : {}),
+    };
     if (jsonMode) payload.response_format = { type: "json_object" };
     const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
@@ -730,7 +738,7 @@ export default {
         if (!convo.length) return errResp("bad_request", "Message cannot be empty.", 400, ch);
 
         const raw = await groqChat(env, [{ role: "system", content: sys }, ...convo], {
-          maxTokens: isCall ? 220 : 450,
+          maxTokens: isCall ? 700 : 900,
           temperature: 0.5,
           jsonMode: true,
         });
@@ -830,3 +838,4 @@ export default {
     }
   },
 };
+```
