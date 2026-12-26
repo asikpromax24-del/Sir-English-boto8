@@ -46,9 +46,10 @@ const moduleCount = courses.reduce((n, c) => n + (curriculum.COURSES[c].levels |
 check("three Academy courses present", courses.length === 3);
 check("36 modules present", moduleCount === 36);
 check("curriculum content covers 36 modules", courses.every(c => Object.keys(curriculum.CONTENT?.[c] || {}).length >= 12));
+check("health endpoint reports v5.4.0", /version:\s*"5\.4\.0"/.test(api));
 check("Frontend TTS request has 12-second abort fallback", /ttsController\.abort\(\)[\s\S]*?signal:\s*ttsController\.signal/.test(app));
 check("Frontend API helper retries expired session only once", /r\.status === 401 && !retried/.test(app));
 check("API helper surfaces backend error detail", /data\.detail \|\| data\.error/.test(app));
 
-console.log(`Integration contract audit: ${expected.length + frontendPaths.size + 8 - failed}/${expected.length + frontendPaths.size + 8} PASS`);
+console.log(`Integration contract audit: ${expected.length + frontendPaths.size + 9 - failed}/${expected.length + frontendPaths.size + 9} PASS`);
 if (failed) process.exit(1);
