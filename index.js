@@ -1,3 +1,4 @@
+```javascript
 /**
  * SIR ENGLISH AI — Complete Cloudflare Workers Backend (KV-Only, Zero D1/SQL Needed)
  * Preserves all 36 Academy modules (EN + BN + quizzes), Coach Maya, Voice Pro,
@@ -520,7 +521,7 @@ export default {
           runtime: "cloudflare-workers-kv",
           storage: env.BOT_KV ? "cloudflare-kv" : "memory-dev",
           groq: Boolean(env.GROQ_API_KEY),
-          version: "5.3.1",
+          version: "5.4.0",
           modules: 36,
           time: nowSec(),
         }, 200, ch);
@@ -1036,3 +1037,4 @@ export default {
   },
 };
 
+```
