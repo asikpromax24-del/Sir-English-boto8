@@ -1669,6 +1669,7 @@ html, body { overflow-x: hidden; }
         <span class="greet-tag">YOUR LEARNING SPACE • আপনার শেখার জায়গা</span>
         <h1 class="hero-h1">Your profile</h1>
         <p class="hero-sub">আপনার শেখার অগ্রগতি, পছন্দ ও অ্যাপের অবস্থা।</p>
+        <span class="version-label">Sir English AI · v5.4.0</span>
       </div>
       <div class="glass st-box profile-panel">
         <div class="st-box-head"><strong>Learning preferences • শেখার পছন্দ</strong></div>
@@ -1707,11 +1708,11 @@ html, body { overflow-x: hidden; }
 
   <!-- SIR ENGLISH AI — Five-tab navigation -->
   <nav class="bottom-nav" aria-label="Main navigation">
-    <button class="nav-item active" data-main-tab="today" type="button"><span>⌂</span><small>Today</small></button>
-    <button class="nav-item" data-main-tab="learn" type="button"><span>▤</span><small>Learn</small></button>
-    <button class="nav-item" data-main-tab="speak" type="button"><span>🎙</span><small>Speak</small></button>
-    <button class="nav-item" data-main-tab="words" type="button"><span>abc</span><small>Words</small></button>
-    <button class="nav-item" data-main-tab="me" type="button"><span>●</span><small>Me</small></button>
+    <button class="nav-item active" data-main-tab="today" type="button" aria-label="Today / আজ" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><small><span>Today</span><span lang="bn">আজ</span></small></button>
+    <button class="nav-item" data-main-tab="course" type="button" aria-label="Course / কোর্স"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21zM4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><small><span>Course</span><span lang="bn">কোর্স</span></small></button>
+    <button class="nav-item" data-main-tab="coach" type="button" aria-label="Coach / কোচ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-6l-5 4v-4h-.5A2.5 2.5 0 0 1 4 14.5zM8 8h8M8 12h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><small><span>Coach</span><span lang="bn">কোচ</span></small></button>
+    <button class="nav-item" data-main-tab="practice" type="button" aria-label="Practice / অনুশীলন"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8a2 2 0 0 1 2 2v15H6V6a2 2 0 0 1 2-2zM9 3h6v3H9zM9 11h6M9 15h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><small><span>Practice</span><span lang="bn">অনুশীলন</span></small></button>
+    <button class="nav-item" data-main-tab="profile" type="button" aria-label="Profile / প্রোফাইল"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><small><span>Profile</span><span lang="bn">প্রোফাইল</span></small></button>
   </nav>
   <!-- Hidden compatibility controls used by the existing, preserved legacy handlers. -->
   <div hidden aria-hidden="true">
@@ -2988,7 +2989,7 @@ html, body { overflow-x: hidden; }
             <button class="btn-grad" id="vbAdd" type="button">Save word to notebook</button>
           </div>
         </details>
-        <div class="vocab-list-heading"><div><h3>Your word collection</h3><p id="vbListMeta">Loading your saved words…</p></div><span class="vocab-book-icon">▤</span></div>
+        <div class="vocab-list-heading"><div><h3>Your word collection</h3><p id="vbListMeta">Loading your saved words…</p></div><span class="vocab-book-icon" aria-hidden="true">Aa</span></div>
         <div id="vbList" class="vocab-list" aria-live="polite"><div class="vocab-empty">Loading saved vocabulary…</div></div>
         <p class="vocab-footnote">Review intervals are managed by your existing Sir English AI Cloudflare KV notebook. Course lessons and their original vocabulary content remain part of the full Academy curriculum.</p>`;
       let vocabItems = [], vocabFilter = "all";
@@ -3465,17 +3466,18 @@ html[data-theme="dark"] #liveCall,body[data-theme="dark"] #liveCall{background:#
 (function(){
   const $=(s)=>document.querySelector(s);
   const $$=(s)=>Array.from(document.querySelectorAll(s));
-  const tabMap={today:"home",learn:"path",speak:"coach",words:"tools"};
+  const tabMap={today:"home",course:"path",coach:"coach",practice:"studio",profile:"me"};
   function activate(tab){
     $$(".bottom-nav [data-main-tab]").forEach(b=>{const on=b.dataset.mainTab===tab;b.classList.toggle("active",on);if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
-    if(tab==="words"){const vocab=$("#navVocab");if(vocab)vocab.click();return;}
-    $$(".screen").forEach(s=>s.classList.remove("active"));
-    const target=tab==="me"?"me":tabMap[tab];
+    const target=tabMap[tab];
     const screen=$("#scr-"+target);
-    if(screen)screen.classList.add("active");
+    $$(".screen").forEach(s=>{
+      const on=s===screen;
+      s.classList.toggle("active",on);
+      s.setAttribute("aria-hidden",String(!on));
+    });
     window.scrollTo({top:0,behavior:"smooth"});
-    if(tab==="learn") window.__v8OnScreen?.("path");
-    if(tab==="speak") window.__v8OnScreen?.("coach");
+    if(target)window.__v8OnScreen?.(target);
   }
   $$(".bottom-nav [data-main-tab]").forEach(b=>b.addEventListener("click",()=>activate(b.dataset.mainTab)));
   // Re-map legacy screens into the five-tab model while retaining all their existing handlers.
@@ -3500,15 +3502,25 @@ html[data-theme="dark"] #liveCall,body[data-theme="dark"] #liveCall{background:#
     const out=$("#seHealthResult");health.disabled=true;health.textContent="Checking…";out.textContent="Checking Worker health…";
     try{const r=await fetch((window.SIR_API_URL||location.origin)+"/api/health",{headers:{"Accept":"application/json"}});
       if(!r.ok)throw new Error("HTTP "+r.status);
-      const d=await r.json();out.textContent="Connected · "+(d.status||"Health endpoint responded")+".";
+      const d=await r.json();out.textContent="Connected · "+(d.version?"v"+d.version+" · ":"")+(d.status||"Health endpoint responded")+".";
     }catch(e){out.textContent="Could not verify connection: "+(e.message||"network error");}
     finally{health.disabled=false;health.textContent="Check connection";}
   });
   $$("[data-open-screen]").forEach(b=>b.addEventListener("click",()=>{
     const name=b.dataset.openScreen;
-    $$(".screen").forEach(s=>s.classList.remove("active"));
-    $("#scr-"+name)?.classList.add("active");
-    $$(".bottom-nav [data-main-tab]").forEach(x=>x.classList.remove("active"));
+    const screen=$("#scr-"+name);
+    $$(".screen").forEach(s=>{
+      const on=s===screen;
+      s.classList.toggle("active",on);
+      s.setAttribute("aria-hidden",String(!on));
+    });
+    const tabForScreen={home:"today",path:"course",coach:"coach",studio:"practice",me:"profile"};
+    const selected=tabForScreen[name];
+    $$(".bottom-nav [data-main-tab]").forEach(x=>{
+      const on=x.dataset.mainTab===selected;
+      x.classList.toggle("active",on);
+      if(on)x.setAttribute("aria-current","page");else x.removeAttribute("aria-current");
+    });
     window.scrollTo({top:0,behavior:"smooth"});
     window.__v8OnScreen?.(name);
   }));
@@ -3536,6 +3548,34 @@ html,body{font-family:Inter,'Hind Siliguri',system-ui,sans-serif;letter-spacing:
 @media(max-width:600px){.container{padding:16px 14px calc(105px + env(safe-area-inset-bottom))}.hero-h1{font-size:clamp(31px,9vw,40px)}.hero-card,.course-prog-card{padding:16px}.stats-3{gap:7px}.stat-tile{padding:11px 4px}.st-val{font-size:20px}.sequence-steps{gap:3px}.sequence-step span{width:26px;height:26px}.sequence-step b{font-size:9px}.sequence-step small{font-size:8px}.sequence-steps>i{min-width:3px}.sequence-heading h2{font-size:14px}.sequence-note{font-size:10px}.profile-links{grid-template-columns:1fr}.bottom-nav{left:0;right:0}}
 html[data-theme="dark"],body[data-theme="dark"]{--bg:#0C1424;--surface:#121E32;--subtle:#18273F;--border:#263A57;--text:#F1F5FA;--muted:#A9B8CC;color-scheme:dark}html[data-theme="dark"] body,body[data-theme="dark"]{background:#0C1424;color:#F1F5FA}html[data-theme="dark"] .aurora-bg,body[data-theme="dark"] .aurora-bg{background:#0C1424}html[data-theme="dark"] .glass,html[data-theme="dark"] .stat-tile,html[data-theme="dark"] .act-card,html[data-theme="dark"] .t-mini,html[data-theme="dark"] .topic-row,html[data-theme="dark"] .st-box,html[data-theme="dark"] .path-hero,html[data-theme="dark"] .modal-card,html[data-theme="dark"] .learning-sequence,body[data-theme="dark"] .glass,body[data-theme="dark"] .stat-tile,body[data-theme="dark"] .act-card,body[data-theme="dark"] .t-mini,body[data-theme="dark"] .topic-row,body[data-theme="dark"] .st-box,body[data-theme="dark"] .path-hero,body[data-theme="dark"] .modal-card,body[data-theme="dark"] .learning-sequence{background:#121E32;color:#F1F5FA;border-color:#263A57}html[data-theme="dark"] .topbar,html[data-theme="dark"] .bottom-nav,html[data-theme="dark"] .sidebar,body[data-theme="dark"] .topbar,body[data-theme="dark"] .bottom-nav,body[data-theme="dark"] .sidebar{background:#101B2D;border-color:#263A57}html[data-theme="dark"] .hero-h1,html[data-theme="dark"] .brand-title,html[data-theme="dark"] .sequence-heading h2,body[data-theme="dark"] .hero-h1,body[data-theme="dark"] .brand-title,body[data-theme="dark"] .sequence-heading h2{color:#F1F5FA}html[data-theme="dark"] .hero-card,html[data-theme="dark"] .course-prog-card,html[data-theme="dark"] .v8-input,html[data-theme="dark"] .v8-textarea,html[data-theme="dark"] .v8-select,html[data-theme="dark"] .pill-btn,body[data-theme="dark"] .hero-card,body[data-theme="dark"] .course-prog-card,body[data-theme="dark"] .v8-input,body[data-theme="dark"] .v8-textarea,body[data-theme="dark"] .v8-select,body[data-theme="dark"] .pill-btn{background:#18273F;color:#F1F5FA;border-color:#263A57}html[data-theme="dark"] .ring-inner,body[data-theme="dark"] .ring-inner{background:#121E32}html[data-theme="dark"] .nav-item.active,body[data-theme="dark"] .nav-item.active{background:#18273F;color:#F1F5FA}html[data-theme="dark"] .continue-banner,body[data-theme="dark"] .continue-banner{background:#164A8A}html[data-theme="dark"] .maya-bar,body[data-theme="dark"] .maya-bar{background:#26264B;color:#F1F5FA}html[data-theme="dark"] .sequence-step b,html[data-theme="dark"] .sequence-step small,html[data-theme="dark"] .sequence-note,body[data-theme="dark"] .sequence-step b,body[data-theme="dark"] .sequence-step small,body[data-theme="dark"] .sequence-note{color:#A9B8CC}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+
+<style id="sir-v54-navigation-polish">
+.version-label{display:inline-flex;align-items:center;padding:5px 10px;border:1px solid #C7D7EA;border-radius:999px;background:#EEF3F8;color:#344B68;font-size:11px;font-weight:700;letter-spacing:.02em}
+.bottom-nav .nav-item{min-width:48px;min-height:64px;padding:6px 2px;gap:3px;border:1px solid transparent;border-radius:16px;color:#52647C;touch-action:manipulation;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.bottom-nav .nav-item svg{width:21px;height:21px;flex:none}
+.bottom-nav .nav-item small{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:9px;font-weight:700;line-height:1.12;white-space:nowrap}
+.bottom-nav .nav-item.active{background:#E8F0FA;border-color:#C8D9EE;color:#164A8A;box-shadow:0 2px 8px rgba(22,74,138,.10)}
+.bottom-nav .nav-item:active{transform:scale(.97)}
+.badge-ai{background:#EEF2FF;color:#3730A3;border:1px solid #C7D2FE;font-weight:800}
+.qp-tile{background:#F1F6FC!important;color:#16233A!important;border:1px solid #D9E3EF!important;box-shadow:0 2px 8px rgba(22,35,58,.06)!important}
+.qp-tile span,.qp-tile b{color:inherit}
+.msg.ai .m-body{background:#EFEEFF;color:#27254F;border-color:#D9D6FF}
+.m-tip{background:#E7F5EE;color:#12643F;border-color:#B8E2CB}
+.m-bn{color:#334155}
+.speak-mini{background:#E0F2FE;color:#075985;border:1px solid #BAE6FD;font-weight:700}
+.version-label,.badge-ai,.qp-tile,.m-tip,.m-bn,.speak-mini{overflow-wrap:anywhere}
+@media(max-width:380px){.bottom-nav .nav-item small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.bottom-nav .nav-item{transition:none}}
+html[data-theme="dark"] .version-label,body[data-theme="dark"] .version-label{background:#18273F;border-color:#49658A;color:#DCE8F7}
+html[data-theme="dark"] .bottom-nav .nav-item,body[data-theme="dark"] .bottom-nav .nav-item{color:#B8C7DA}
+html[data-theme="dark"] .bottom-nav .nav-item.active,body[data-theme="dark"] .bottom-nav .nav-item.active{background:#1E3555;border-color:#49658A;color:#EAF2FC}
+html[data-theme="dark"] .badge-ai,body[data-theme="dark"] .badge-ai{background:#312E81;color:#E0E7FF;border-color:#6366F1}
+html[data-theme="dark"] .qp-tile,body[data-theme="dark"] .qp-tile{background:#18273F!important;color:#F1F5FA!important;border-color:#49658A!important}
+html[data-theme="dark"] .msg.ai .m-body,body[data-theme="dark"] .msg.ai .m-body{background:#26264B;color:#F1F5FA;border-color:#4A4A78}
+html[data-theme="dark"] .m-tip,body[data-theme="dark"] .m-tip{background:#134E4A;color:#A7F3D0;border-color:#2D7A70}
+html[data-theme="dark"] .m-bn,body[data-theme="dark"] .m-bn{color:#DBEAFE}
+html[data-theme="dark"] .speak-mini,body[data-theme="dark"] .speak-mini{background:#164E63;color:#CFFAFE;border-color:#0E7490}
 </style>
 
 </body>
