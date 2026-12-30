@@ -1,0 +1,2253 @@
+{
+  "version": "8.1.0",
+  "pass_percent": 80,
+  "cefr_disclaimer": "CEFR levels (B1–C2) are used as a structured reference framework. Completing lessons or earning XP alone does NOT certify a learner as C1 or C2. Demonstrated proficiency requires passing grammar/vocabulary checks, listening/reading assessments, writing tasks, and live Coach Maya speaking evaluations.",
+  "cefr_levels": [
+    {
+      "level": "B1",
+      "name": "Intermediate",
+      "name_bn": "মধ্যম পর্যায়",
+      "academy_level_ref": 1,
+      "outcomes": [
+        "Handle everyday conversations, travel, and familiar work situations clearly.",
+        "Use core tenses, first/second/third conditionals, and clear sentence links accurately.",
+        "Explain opinions briefly and understand main points of slow, clear speech."
+      ],
+      "mastery_gate": "≥80% on B1 module quizzes + 1 completed Coach Maya speaking turn session (5+ turns) + 1 written summary."
+    },
+    {
+      "level": "B2",
+      "name": "Upper-Intermediate",
+      "name_bn": "উচ্চ-মধ্যম পর্যায়",
+      "academy_level_ref": 2,
+      "outcomes": [
+        "Communicate fluently in workplace meetings, emails, and structured discussions.",
+        "Use passive voice, reported speech, relative clauses, gerunds/infinitives, collocations, and phrasal verbs naturally.",
+        "Apply word/sentence stress and rising/falling intonation for clear intent."
+      ],
+      "mastery_gate": "≥80% on B2 quizzes + structured PEEL paragraph + 10-turn workplace roleplay with Coach Maya."
+    },
+    {
+      "level": "C1",
+      "name": "Advanced",
+      "name_bn": "উন্নত পর্যায়",
+      "academy_level_ref": 3,
+      "outcomes": [
+        "Express complex ideas flexibly with precise register, synonyms, hedging, and complex clauses.",
+        "Understand connected fast speech and diverse accents comfortably.",
+        "Deliver structured presentations and diplomatic negotiations."
+      ],
+      "mastery_gate": "≥80% on C1 assessments + diplomatic negotiation roleplay + formal report/proposal draft."
+    },
+    {
+      "level": "C2",
+      "name": "Proficiency / Professional Mastery",
+      "name_bn": "দক্ষতা / পেশাগত মাস্টারি",
+      "academy_level_ref": 4,
+      "outcomes": [
+        "Command executive presentations, Q&A, persuasive leadership, and high-stakes negotiation.",
+        "Write balanced argumentative prose with nuanced concessions and evidence-backed rebuttals.",
+        "Adapt tone, nuance, and cultural framing effortlessly across global contexts."
+      ],
+      "mastery_gate": "≥85% capstone & final mastery assessment + live executive speaking evaluation + argumentative essay."
+    }
+  ],
+  "adaptive_map": {
+    "grammar": {
+      "label": "Grammar & Sentence Mastery",
+      "recommended_units": [
+        "gram-conditionals",
+        "gram-passive",
+        "gram-reported-speech",
+        "gram-relative-clauses",
+        "gram-gerund-infinitive",
+        "gram-modals",
+        "gram-complex-sentences"
+      ],
+      "coach_action": "Ask Coach Maya for live grammar correction roleplay."
+    },
+    "vocab": {
+      "label": "Vocabulary & Expressions",
+      "recommended_units": [
+        "vocab-collocations",
+        "vocab-phrasal-verbs",
+        "vocab-nuance-register"
+      ],
+      "coach_action": "Practice contextual word pairs in conversation with Maya."
+    },
+    "listening": {
+      "label": "Listening & Pronunciation",
+      "recommended_units": [
+        "pron-word-sentence-stress",
+        "pron-intonation",
+        "pron-connected-speech"
+      ],
+      "coach_action": "Run a live voice call with Maya focusing on stress and rhythm."
+    },
+    "speaking": {
+      "label": "Speaking & Public Speaking",
+      "recommended_units": [
+        "speak-public-speaking",
+        "pron-intonation"
+      ],
+      "coach_action": "Start a Live Call with Maya for a 60-second pitch + Q&A."
+    },
+    "writing": {
+      "label": "Reading & Writing",
+      "recommended_units": [
+        "write-essay-structure",
+        "write-argumentative"
+      ],
+      "coach_action": "Draft a PEEL or rebuttal paragraph and review it with Practice Studio."
+    }
+  },
+  "units": [
+    {
+      "id": "gram-conditionals",
+      "cefr": "B1",
+      "area": "grammar",
+      "title": "Conditionals (Zero, First, Second, Third & Mixed)",
+      "title_bn": "কন্ডিশনাল বাক্য (Zero, First, Second, Third ও Mixed)",
+      "objective": "Choose the right conditional structure to talk accurately about facts, real future plans, hypothetical situations, and past regrets.",
+      "learn_en": "Conditionals link a condition (if-clause) to a result. Zero conditional states facts (If you heat water, it boils). First conditional talks about likely future outcomes (If I finish early, I'll call you). Second conditional imagines unreal present/future situations (If I had more time, I would practice daily). Third conditional reflects on unreal past outcomes (If I had prepared, I would have passed). Mixed conditionals connect a past cause to a present result (If I had taken that job, I would live in Dhaka now).",
+      "learn_bn": "কন্ডিশনাল বাক্য একটি শর্তের সাথে ফলাফলকে যুক্ত করে। Zero: চিরন্তন সত্য (If you heat water, it boils)। First: বাস্তব ভবিষ্যৎ সম্ভাবনা (If I finish early, I'll call you)। Second: বর্তমান/ভবিষ্যতের কাল্পনিক অবস্থা (If I had more time, I would practice daily)। Third: অতীতের অবাস্তব ফলাফল বা আফসোস (If I had prepared, I would have passed)। Mixed: অতীতের শর্ত + বর্তমানের ফল।",
+      "examples": [
+        {
+          "en": "If the client approves the budget, we'll launch on Monday.",
+          "bn": "ক্লায়েন্ট বাজেট অনুমোদন করলে আমরা সোমবার লঞ্চ করব।"
+        },
+        {
+          "en": "If I were in your position, I would ask for written confirmation.",
+          "bn": "আমি তোমার জায়গায় থাকলে লিখিত নিশ্চয়তা চাইতাম।"
+        },
+        {
+          "en": "If she had checked the report twice, she wouldn't have missed that figure.",
+          "bn": "সে রিপোর্টটা দুবার যাচাই করলে ওই সংখ্যাটা বাদ পড়ত না।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "unless",
+          "note": "means 'if not' (e.g., Unless we hurry, we'll miss the bus)."
+        },
+        {
+          "term": "provided that",
+          "note": "formal alternative to 'if' for conditions."
+        },
+        {
+          "term": "in case",
+          "note": "precaution for a possible future event."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "If I will see him, I will tell him.",
+          "right": "If I see him, I will tell him.",
+          "why_bn": "First conditional-এর if-clause-এ 'will' বসে না; Present Simple বসে।"
+        },
+        {
+          "wrong": "If I would have known, I had helped.",
+          "right": "If I had known, I would have helped.",
+          "why_bn": "Third conditional-এ if-clause-এ 'had + V3' এবং মূল clause-এ 'would have + V3' বসে।"
+        }
+      ],
+      "practice": "Write one First, one Second, and one Third conditional sentence about your career or English learning goals.",
+      "maya_prompt": "Let's practice conditionals! Ask me three 'what if' questions—one realistic future plan (First), one hypothetical scenario (Second), and one past reflection (Third)—and correct my tense forms.",
+      "quiz": [
+        {
+          "q": "Choose the correct First Conditional sentence:",
+          "options": [
+            "If it rains tomorrow, we will cancel the outdoor event.",
+            "If it will rain tomorrow, we cancel the outdoor event.",
+            "If it rained tomorrow, we will cancel the outdoor event.",
+            "If it rain tomorrow, we would cancel the outdoor event."
+          ],
+          "answer": 0,
+          "explain": "First conditional uses Present Simple in the if-clause and will + base verb in the main clause.",
+          "explain_bn": "First conditional-এ if-clause-এ Present Simple এবং মূল অংশে will + base verb ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which sentence expresses an unreal past regret (Third Conditional)?",
+          "options": [
+            "If I studied harder, I would pass.",
+            "If I study harder, I will pass.",
+            "If I had studied harder, I would have passed.",
+            "If I study harder, I pass."
+          ],
+          "answer": 2,
+          "explain": "Third conditional uses 'if + had + V3, would have + V3' for unreal past outcomes.",
+          "explain_bn": "অতীতের অবাস্তব ফলাফল বোঝাতে 'if + had + V3, would have + V3' বসে।"
+        },
+        {
+          "q": "What does 'unless' mean in 'We won't start unless everyone arrives'?",
+          "options": [
+            "because",
+            "if not",
+            "after",
+            "even though"
+          ],
+          "answer": 1,
+          "explain": "'Unless' means 'if not'—so it means 'if everyone does not arrive'.",
+          "explain_bn": "'Unless' মানে 'if not' অর্থাৎ 'যদি না'।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a First Conditional sentence promising what you will do if you practice English for 15 minutes every day.",
+          "prompt_bn": "প্রতিদিন ১৫ মিনিট ইংরেজি অনুশীলন করলে কী হবে—তা নিয়ে একটি First Conditional বাক্য লিখুন।",
+          "starter": "If I practice English every day,",
+          "keywords": [
+            "if",
+            "will"
+          ],
+          "model": "If I practice English every day, I will speak more confidently at work.",
+          "tip_bn": "if-clause-এ Present Simple এবং মূল অংশে 'will + base verb' ব্যবহার করুন।"
+        },
+        "dialogue_fill": {
+          "context": "A teammate asks whether you'll finish the slide deck before 4 PM.",
+          "turns": [
+            {
+              "speaker": "Colleague",
+              "text": "Will the slides be ready by 4 PM?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "If the final chart arrives before 2 PM, I will send the deck by 4 PM.",
+          "keywords": [
+            "if",
+            "will"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "If I will see the manager tomorrow, I will ask for the schedule.",
+          "corrected": "If I see the manager tomorrow, I will ask for the schedule.",
+          "why_bn": "First conditional-এর if-clause-এ 'will' বসে না; 'If I see' সঠিক।"
+        }
+      }
+    },
+    {
+      "id": "gram-passive",
+      "cefr": "B2",
+      "area": "grammar",
+      "title": "Passive Voice in Professional English",
+      "title_bn": "প্যাসিভ ভয়েস (পেশাগত ও প্রাতিষ্ঠানিক ইংরেজিতে)",
+      "objective": "Use passive voice naturally when the action, result, or object matters more than who performed it.",
+      "learn_en": "Passive voice is formed with 'be + past participle (V3)'. Use it in reports, emails, policies, and polite diplomacy when the doer is unknown, obvious, or intentionally omitted to sound objective. Example: 'The invoice was sent yesterday' focuses on the invoice, not the clerk. Avoid overusing passive when clear ownership is needed in leadership updates.",
+      "learn_bn": "যখন কাজটি বা ফলাফলটি কর্তার চেয়ে বেশি গুরুত্বপূর্ণ, তখন 'be + V3' দিয়ে Passive voice ব্যবহৃত হয়। রিপোর্ট, ইমেইল, নীতিমালা এবং ভদ্র পেশাগত যোগাযোগে এটি খুব কার্যকর। যেমন: 'The invoice was sent yesterday'। তবে কার দায়িত্ব তা স্পষ্ট করতে হলে Active voice ভালো।",
+      "examples": [
+        {
+          "en": "The final schedule will be shared before 5 PM.",
+          "bn": "চূড়ান্ত সময়সূচি বিকেল ৫টার আগে শেয়ার করা হবে।"
+        },
+        {
+          "en": "Several login errors have been fixed in the latest update.",
+          "bn": "সর্বশেষ আপডেটে বেশ কয়েকটি লগইন ত্রুটি ঠিক করা হয়েছে।"
+        },
+        {
+          "en": "All applications are reviewed within five working days.",
+          "bn": "সব আবেদন পাঁচ কার্যদিবসের মধ্যে পর্যালোচনা করা হয়।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to be implemented",
+          "note": "put into action formally."
+        },
+        {
+          "term": "to be delayed",
+          "note": "postponed past the planned time."
+        },
+        {
+          "term": "to be approved",
+          "note": "officially accepted."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "The email was send yesterday.",
+          "right": "The email was sent yesterday.",
+          "why_bn": "Passive voice-এ সর্বদা verb-এর V3 (past participle) বসে।"
+        },
+        {
+          "wrong": "A mistake was happened.",
+          "right": "A mistake happened.",
+          "why_bn": "'happen' একটি intransitive verb; এর passive হয় না।"
+        }
+      ],
+      "practice": "Rewrite three active sentences from your workplace or study routine into formal passive sentences suitable for a status report.",
+      "maya_prompt": "Let's practice passive voice for professional updates. Give me 3 active workplace sentences to turn into natural passive voice, and check my past participles.",
+      "quiz": [
+        {
+          "q": "Which passive sentence is grammatically correct?",
+          "options": [
+            "The contract was signed yesterday.",
+            "The contract was sign yesterday.",
+            "The contract signed yesterday.",
+            "The contract is signed yesterday."
+          ],
+          "answer": 0,
+          "explain": "Past passive uses 'was/were + past participle (signed)'.",
+          "explain_bn": "অতীতের Passive voice-এ 'was/were + V3 (signed)' ব্যবহৃত হয়।"
+        },
+        {
+          "q": "When is passive voice MOST appropriate?",
+          "options": [
+            "When emphasizing the person responsible for an urgent task.",
+            "When the action or result matters more than the doer.",
+            "Only when speaking to close friends.",
+            "When using intransitive verbs like 'arrive'."
+          ],
+          "answer": 1,
+          "explain": "Passive highlights the action/result when the actor is unknown, obvious, or less relevant.",
+          "explain_bn": "কাজ বা ফলাফলকে বেশি গুরুত্ব দিতে Passive voice ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which verb CANNOT be used in the passive voice?",
+          "options": [
+            "deliver",
+            "review",
+            "happen",
+            "approve"
+          ],
+          "answer": 2,
+          "explain": "'Happen' is intransitive and takes no direct object, so it has no passive form.",
+          "explain_bn": "'Happen' অকর্মক ক্রিয়া (intransitive), তাই এর passive হয় না।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a formal passive status update saying the report was completed yesterday.",
+          "prompt_bn": "রিপোর্টটি গতকাল শেষ করা হয়েছে—এটি পেশাদার Passive voice-এ লিখুন।",
+          "starter": "The final report",
+          "keywords": [
+            "was",
+            "were",
+            "has been",
+            "will be"
+          ],
+          "model": "The final report was completed yesterday and shared with the team.",
+          "tip_bn": "Passive-এ 'be + V3' (was completed / has been shared) ব্যবহার করুন।"
+        },
+        "dialogue_fill": {
+          "context": "A client asks about an invoice they submitted.",
+          "turns": [
+            {
+              "speaker": "Client",
+              "text": "Did your finance team process my invoice?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Yes, your invoice was processed this morning and the receipt has been emailed.",
+          "keywords": [
+            "was",
+            "been"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "The updated schedule was send to all members, and a delay was happened.",
+          "corrected": "The updated schedule was sent to all members, and a delay happened.",
+          "why_bn": "'send'-এর V3 হলো 'sent', এবং 'happen' অকর্মক ক্রিয়া হওয়ায় এর passive হয় না।"
+        }
+      }
+    },
+    {
+      "id": "gram-reported-speech",
+      "cefr": "B2",
+      "area": "grammar",
+      "title": "Reported Speech (Indirect Statements & Questions)",
+      "title_bn": "রিপোর্টেড স্পিচ (পরোক্ষ বক্তব্য ও প্রশ্ন)",
+      "objective": "Summarize what someone said accurately in meetings, emails, and stories without quoting every word.",
+      "learn_en": "Reported speech shifts direct quotes back one tense when the reporting verb is in the past: 'I am ready' → She said (that) she was ready. Pronouns and time markers also shift ('today' → 'that day', 'tomorrow' → 'the next day'). For reported questions, use statement word order with NO 'do/does/did': 'Where do you live?' → He asked where I lived.",
+      "learn_bn": "অন্যের কথা পরোক্ষভাবে বলতে গেলে সাধারণত tense এক ধাপ পেছনে যায়: 'I am ready' → She said she was ready। সময়সূচক শব্দও বদলায় (tomorrow → the next day)। পরোক্ষ প্রশ্নে সাধারণ বাক্যের মতো word order থাকে (do/does/did বাদ যায়)।",
+      "examples": [
+        {
+          "en": "The manager said that the deadline had been moved to Friday.",
+          "bn": "ম্যানেজার বলেছেন যে ডেডলাইন শুক্রবারে সরিয়ে নেওয়া হয়েছে।"
+        },
+        {
+          "en": "She asked whether we could join the call at 10 AM.",
+          "bn": "তিনি জিজ্ঞেস করেছেন আমরা সকাল ১০টার কলে যোগ দিতে পারব কি না।"
+        },
+        {
+          "en": "They told us to submit the draft by noon.",
+          "bn": "তারা আমাদের দুপুরের মধ্যে খসড়া জমা দিতে বলেছে।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "say vs. tell",
+          "note": "'tell' always needs a person object (told me); 'say' does not (said that...)."
+        },
+        {
+          "term": "whether",
+          "note": "formal alternative to 'if' in reported yes/no questions."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He asked me where do I work.",
+          "right": "He asked me where I worked.",
+          "why_bn": "Reported question-এ স্বাভাবিক বাক্যের ক্রম (subject + verb) ব্যবহৃত হয়।"
+        },
+        {
+          "wrong": "She said me the news.",
+          "right": "She told me the news.",
+          "why_bn": "'me' এর আগে 'tell' বসে, 'say' নয় (অথবা 'said to me')।"
+        }
+      ],
+      "practice": "Summarize three things someone said in a recent meeting or conversation using 'said that', 'told me', and 'asked if'.",
+      "maya_prompt": "Let's practice reported speech! Tell me 3 short direct quotes from a fictional workplace meeting, and ask me to summarize each one in reported speech.",
+      "quiz": [
+        {
+          "q": "Convert to reported speech: 'Where is the file?' she asked.",
+          "options": [
+            "She asked where is the file.",
+            "She asked where the file was.",
+            "She asked where was the file.",
+            "She asked me where did the file go."
+          ],
+          "answer": 1,
+          "explain": "Reported questions use statement word order (subject + verb) and shift the tense back.",
+          "explain_bn": "পরোক্ষ প্রশ্নে subject + verb ক্রম ও tense পরিবর্তন হয়।"
+        },
+        {
+          "q": "Which sentence uses 'tell' correctly?",
+          "options": [
+            "He told that he was busy.",
+            "He said me he was busy.",
+            "He told me that he was busy.",
+            "He told to me he was busy."
+          ],
+          "answer": 2,
+          "explain": "'Tell' takes a direct personal object without 'to': told me.",
+          "explain_bn": "'Tell'-এর পর সরাসরি ব্যক্তি (me) বসে, 'to' বসে না।"
+        },
+        {
+          "q": "In reported speech with a past reporting verb, 'tomorrow' usually becomes:",
+          "options": [
+            "yesterday",
+            "the next day",
+            "right now",
+            "last week"
+          ],
+          "answer": 1,
+          "explain": "Time expressions shift to match the reporting perspective: 'tomorrow' → 'the next day'.",
+          "explain_bn": "'tomorrow' সাধারণত 'the next day'-তে পরিবর্তিত হয়।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Report what your manager asked you yesterday: 'Can you join the 10 AM call?'",
+          "prompt_bn": "ম্যানেজারের প্রশ্নটি পরোক্ষভাবে (Reported Speech) লিখুন।",
+          "starter": "My manager asked",
+          "keywords": [
+            "asked",
+            "if",
+            "whether",
+            "could"
+          ],
+          "model": "My manager asked whether I could join the 10 AM call.",
+          "tip_bn": "Reported question-এ 'whether/if + subject + verb' ক্রম অনুসরণ করুন।"
+        },
+        "dialogue_fill": {
+          "context": "Updating a teammate who missed a client call.",
+          "turns": [
+            {
+              "speaker": "Teammate",
+              "text": "What did the client say about the launch date?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "They said that they wanted to move the launch date to next Friday.",
+          "keywords": [
+            "said",
+            "told"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "She said me that she will finish the file, and asked where do I live.",
+          "corrected": "She told me that she would finish the file, and asked where I lived.",
+          "why_bn": "'me'-এর আগে 'told' বসে, 'will'→'would', এবং পরোক্ষ প্রশ্নে 'where I lived' হয়।"
+        }
+      }
+    },
+    {
+      "id": "gram-relative-clauses",
+      "cefr": "B2",
+      "area": "grammar",
+      "title": "Relative Clauses (Defining & Non-Defining)",
+      "title_bn": "রিলেটিভ ক্লজ (তথ্য সমৃদ্ধ ও স্পষ্ট বাক্য)",
+      "objective": "Combine short, choppy sentences into fluent, detailed sentences using who, which, that, where, and whose.",
+      "learn_en": "Defining relative clauses identify exactly which person or thing you mean (no commas): 'The report that arrived today is urgent.' Non-defining clauses add extra optional detail (with commas; never use 'that'): 'Our director, who joined last year, approved the plan.' Using relative clauses immediately elevates writing clarity.",
+      "learn_bn": "Defining relative clause নির্দিষ্ট ব্যক্তি/বস্তুকে চিহ্নিত করে (কমা বসে না)। Non-defining clause অতিরিক্ত তথ্য যোগ করে (কমা বসে, এবং 'that' ব্যবহার করা যায় না)। এটি আপনার বাক্যকে অনেক বেশি প্রাঞ্জল ও উন্নত করে।",
+      "examples": [
+        {
+          "en": "The candidate who spoke clearly impressed the panel.",
+          "bn": "যে প্রার্থী স্পষ্টভাবে কথা বলেছেন, তিনি প্যানেলকে মুগ্ধ করেছেন।"
+        },
+        {
+          "en": "This template, which takes five minutes to complete, saves hours weekly.",
+          "bn": "এই টেমপ্লেটটি, যা পূরণ করতে পাঁচ মিনিট লাগে, প্রতি সপ্তাহে কয়েক ঘণ্টা বাঁচায়।"
+        },
+        {
+          "en": "We partnered with a firm whose team works across Asia.",
+          "bn": "আমরা এমন একটি প্রতিষ্ঠানের সাথে কাজ করছি যাদের টিম পুরো এশিয়া জুড়ে কাজ করে।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "whose",
+          "note": "shows possession for people or organizations."
+        },
+        {
+          "term": "in which / where",
+          "note": "links a place or situation to extra context."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Dhaka, that is the capital, is busy.",
+          "right": "Dhaka, which is the capital, is busy.",
+          "why_bn": "কমাযুক্ত Non-defining clause-এ 'that' বসে না; 'which' বসে।"
+        },
+        {
+          "wrong": "The man which called you is outside.",
+          "right": "The man who called you is outside.",
+          "why_bn": "ব্যক্তির ক্ষেত্রে 'which' নয়, 'who' বা 'that' বসে।"
+        }
+      ],
+      "practice": "Join two short sentences about your city, job, or favorite book into one sentence using a non-defining relative clause.",
+      "maya_prompt": "Let's practice relative clauses. Give me pairs of short choppy sentences and help me combine them naturally using who, which, whose, or where.",
+      "quiz": [
+        {
+          "q": "Which pronoun is NOT allowed in a non-defining (comma) relative clause?",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "that"
+          ],
+          "answer": 3,
+          "explain": "'That' cannot be used after a comma in non-defining relative clauses.",
+          "explain_bn": "কমাযুক্ত non-defining relative clause-এ 'that' ব্যবহার করা যায় না।"
+        },
+        {
+          "q": "Choose the correct possessive relative pronoun: 'The colleague ___ idea won was promoted.'",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answer": 2,
+          "explain": "'Whose' shows possession ('whose idea').",
+          "explain_bn": "মালিকানা বোঝাতে 'whose' বসে।"
+        },
+        {
+          "q": "Which sentence uses defining clause punctuation correctly?",
+          "options": [
+            "The laptop, that I bought yesterday, is fast.",
+            "The laptop that I bought yesterday is fast.",
+            "The laptop which I bought, yesterday is fast.",
+            "The laptop, I bought yesterday is fast."
+          ],
+          "answer": 1,
+          "explain": "Defining clauses identify the noun and do not take commas.",
+          "explain_bn": "Defining clause-এ কমা বসে না।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Combine these ideas using 'who' or 'which': I read a book. It improved my speaking.",
+          "prompt_bn": "'who' বা 'which' দিয়ে দুটি বাক্য একটি সাবলীল বাক্যে যুক্ত করুন।",
+          "starter": "I read a book",
+          "keywords": [
+            "which",
+            "that",
+            "who",
+            "whose"
+          ],
+          "model": "I read a book which significantly improved my spoken English.",
+          "tip_bn": "বস্তু/বইয়ের জন্য 'which' বা 'that', ব্যক্তির জন্য 'who' ব্যবহার করুন।"
+        },
+        "dialogue_fill": {
+          "context": "Introducing a useful colleague to a new hire.",
+          "turns": [
+            {
+              "speaker": "New Hire",
+              "text": "Who handles customer onboarding here?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "That's Nadia, who leads our onboarding team and can walk you through the checklist.",
+          "keywords": [
+            "who",
+            "whose"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Dhaka, that is our largest city, has many students which want to learn English.",
+          "corrected": "Dhaka, which is our largest city, has many students who want to learn English.",
+          "why_bn": "কমাযুক্ত clause-এ 'that' নয় 'which', এবং ব্যক্তির পর 'who' বসে।"
+        }
+      }
+    },
+    {
+      "id": "gram-gerund-infinitive",
+      "cefr": "B2",
+      "area": "grammar",
+      "title": "Gerunds & Infinitives (Verb Patterns)",
+      "title_bn": "জেরান্ড ও ইনফিনিটিভ (ক্রিয়ার সঠিক প্যাটার্ন)",
+      "objective": "Use -ing (gerund) and 'to + verb' (infinitive) accurately after common English verbs and prepositions.",
+      "learn_en": "Some verbs are followed by a gerund (-ing): enjoy, avoid, finish, suggest, consider, mind. Others take an infinitive (to + verb): decide, plan, agree, promise, refuse, manage. Always use a gerund after prepositions (interested in learning, look forward to meeting). A few verbs change meaning: 'stop smoking' (quit) vs. 'stop to smoke' (pause another activity).",
+      "learn_bn": "কিছু verb-এর পরে -ing (gerund) বসে (enjoy, avoid, suggest, mind)। কিছু verb-এর পরে 'to + verb' বসে (decide, plan, agree, manage)। যেকোনো preposition-এর পরে -ing বসে (look forward to meeting)।",
+      "examples": [
+        {
+          "en": "I look forward to hearing your feedback on the proposal.",
+          "bn": "প্রস্তাবটির ওপর আপনার মতামত শোনার অপেক্ষায় রইলাম।"
+        },
+        {
+          "en": "We should avoid making promises we cannot keep.",
+          "bn": "আমরা রাখতে পারব না এমন প্রতিশ্রুতি দেওয়া এড়িয়ে চলা উচিত।"
+        },
+        {
+          "en": "They managed to resolve the issue before the launch.",
+          "bn": "তারা লঞ্চের আগেই সমস্যাটি সমাধান করতে পেরেছে।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "look forward to + -ing",
+          "note": "polite email closing; 'to' is a preposition here!"
+        },
+        {
+          "term": "suggest + -ing",
+          "note": "never say 'suggest me to...'"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "I look forward to meet you.",
+          "right": "I look forward to meeting you.",
+          "why_bn": "এখানে 'to' একটি preposition, তাই এরপর verb+ing বসে।"
+        },
+        {
+          "wrong": "She suggested to leave early.",
+          "right": "She suggested leaving early.",
+          "why_bn": "'suggest'-এর পরে সাধারণত gerund (-ing) বসে।"
+        }
+      ],
+      "practice": "Write four sentences using 'look forward to', 'avoid', 'decide', and 'good at' with the correct verb form.",
+      "maya_prompt": "Let's test my gerund and infinitive accuracy! Give me quick fill-in-the-blank speaking prompts with verbs like enjoy, decide, suggest, and look forward to.",
+      "quiz": [
+        {
+          "q": "Choose the correct closing line for a business email:",
+          "options": [
+            "I look forward to hear from you.",
+            "I look forward to hearing from you.",
+            "I look forward hearing from you.",
+            "I am looking forward hear from you."
+          ],
+          "answer": 1,
+          "explain": "In 'look forward to', 'to' is a preposition and requires the -ing form.",
+          "explain_bn": "'look forward to'-এর পরে সর্বদা verb+ing বসে।"
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "He avoided to answer the question.",
+            "He avoided answering the question.",
+            "He avoided answer the question.",
+            "He avoid answering the question."
+          ],
+          "answer": 1,
+          "explain": "The verb 'avoid' is always followed by a gerund (-ing).",
+          "explain_bn": "'avoid' ক্রিয়ার পরে সর্বদা gerund (-ing) বসে।"
+        },
+        {
+          "q": "What is the difference between 'stopped talking' and 'stopped to talk'?",
+          "options": [
+            "No difference at all.",
+            "'stopped talking' means quit speaking; 'stopped to talk' means paused to speak.",
+            "Both refer to future plans.",
+            "'stopped to talk' is incorrect English."
+          ],
+          "answer": 1,
+          "explain": "'Stop + -ing' ends the action; 'stop + to + verb' pauses another action in order to do it.",
+          "explain_bn": "'stop + -ing' মানে কাজটি বন্ধ করা; 'stop + to + verb' মানে অন্য কাজ থামিয়ে কথা বলতে শুরু করা।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a polite email closing using 'look forward to'.",
+          "prompt_bn": "'look forward to' দিয়ে একটি ভদ্র ইমেইল সমাপনী বাক্য লিখুন।",
+          "starter": "I look forward to",
+          "keywords": [
+            "look forward to",
+            "ing"
+          ],
+          "model": "I look forward to hearing your thoughts on the proposal.",
+          "tip_bn": "এখানে 'to' একটি preposition—তাই এরপর অবশ্যই verb+ing বসবে।"
+        },
+        "dialogue_fill": {
+          "context": "Ending a project planning call on a positive note.",
+          "turns": [
+            {
+              "speaker": "Partner",
+              "text": "Thanks for sharing the updated plan!"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Thank you! I really enjoy working with your team and look forward to starting next week.",
+          "keywords": [
+            "ing"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "We decided postponing the meeting, and she suggested to send a short email.",
+          "corrected": "We decided to postpone the meeting, and she suggested sending a short email.",
+          "why_bn": "'decide'-এর পর 'to + verb' এবং 'suggest'-এর পর 'verb+ing' বসে।"
+        }
+      }
+    },
+    {
+      "id": "gram-modals",
+      "cefr": "C1",
+      "area": "grammar",
+      "title": "Modal Verbs for Diplomacy, Certainty & Hedging",
+      "title_bn": "মোডাল ভার্ব (ভদ্রতা, সম্ভাবনা ও সূক্ষ্ম মতামত)",
+      "objective": "Sound diplomatic, nuanced, and confident in meetings using modals of obligation, deduction, and polite hedging.",
+      "learn_en": "Advanced speakers use modal verbs to soften commands and express exact certainty. Deduction: must be (near certain), might/could be (possible), can't be (impossible). Past deduction: must have been, might have missed, shouldn't have done. Hedging: 'Could we consider...?' sounds far more collaborative than 'We must...'.",
+      "learn_bn": "উন্নত ইংরেজিতে মোডাল ভার্ব দিয়ে ভদ্রতা ও নিশ্চিততার মাত্রা বোঝানো হয়। অনুমান: must be (প্রায় নিশ্চিত), might/could be (সম্ভাব্য), can't be (অসম্ভব)। অতীতের অনুমান: must have + V3। মিটিংয়ে নির্দেশের বদলে 'Could we consider...?' বলা অনেক বেশি পেশাদার।",
+      "examples": [
+        {
+          "en": "You must have worked hard to finish that analysis so quickly.",
+          "bn": "এত দ্রুত বিশ্লেষণটি শেষ করতে আপনি নিশ্চয়ই অনেক পরিশ্রম করেছেন।"
+        },
+        {
+          "en": "We might need to adjust the timeline slightly.",
+          "bn": "আমাদের হয়তো সময়সূচিটা একটু পরিবর্তন করতে হতে পারে।"
+        },
+        {
+          "en": "Could you clarify what that metric includes?",
+          "bn": "ওই মেট্রিকে কী কী অন্তর্ভুক্ত আছে তা কি একটু স্পষ্ট করবেন?"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "hedging",
+          "note": "softening a statement to stay objective and diplomatic."
+        },
+        {
+          "term": "must have + V3",
+          "note": "strong logical deduction about a past event."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "He must can do it.",
+          "right": "He must be able to do it.",
+          "why_bn": "দুটি modal verb একসাথে বসে না; 'can'-এর বদলে 'be able to' বসে।"
+        },
+        {
+          "wrong": "You should to check this.",
+          "right": "You should check this.",
+          "why_bn": "Modal verb-এর পরে 'to' বসে না; সরাসরি base verb বসে।"
+        }
+      ],
+      "practice": "Soften three blunt workplace commands ('Send this now', 'You are wrong', 'We need a new plan') using diplomatic modal verbs.",
+      "maya_prompt": "Let's roleplay a tense meeting where I need to disagree politely using modal verbs and hedging (might, could, would, ought to). Correct any blunt phrasing!",
+      "quiz": [
+        {
+          "q": "Which phrase uses modal deduction about a past event correctly?",
+          "options": [
+            "She must forgot the meeting.",
+            "She must have forgotten the meeting.",
+            "She must has forgotten the meeting.",
+            "She must to have forgotten."
+          ],
+          "answer": 1,
+          "explain": "Past deduction uses 'modal + have + past participle (forgotten)'.",
+          "explain_bn": "অতীতের অনুমান বোঝাতে 'modal + have + V3' ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which phrasing is the most diplomatic for suggesting a change?",
+          "options": [
+            "You must change this.",
+            "Change this immediately.",
+            "Could we consider adjusting this section?",
+            "This is wrong."
+          ],
+          "answer": 2,
+          "explain": "'Could we consider...' softens the suggestion and invites collaboration.",
+          "explain_bn": "'Could we consider...' ভদ্র ও পেশাদারভাবে পরামর্শ দিতে ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which sentence is grammatically correct?",
+          "options": [
+            "She will can join later.",
+            "She will be able to join later.",
+            "She should to join later.",
+            "She must joins later."
+          ],
+          "answer": 1,
+          "explain": "Never stack two modals ('will can'); use 'will be able to'.",
+          "explain_bn": "দুটি modal verb একসাথে বসে না; 'will be able to' সঠিক।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Politely disagree with a rushed launch plan using a diplomatic modal (could / might / would).",
+          "prompt_bn": "ভদ্র মোডাল ভার্ব ব্যবহার করে তাড়াহুড়ো করে লঞ্চ করার পরিকল্পনার সাথে বিনীতভাবে দ্বিমত প্রকাশ করুন।",
+          "starter": "Could we consider",
+          "keywords": [
+            "could",
+            "might",
+            "would",
+            "should"
+          ],
+          "model": "Could we consider running a short beta test first so we might catch any major bugs?",
+          "tip_bn": "সরাসরি 'No' না বলে 'Could we consider...' বা 'might' দিয়ে নরমভাবে মত দিন।"
+        },
+        "dialogue_fill": {
+          "context": "A colleague missed a morning deadline and hasn't replied yet.",
+          "turns": [
+            {
+              "speaker": "Lead",
+              "text": "Why didn't Arif join the 9 AM standup?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "He might have gotten stuck in traffic, so we should check in with him shortly.",
+          "keywords": [
+            "might",
+            "could",
+            "must",
+            "should"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "He must can finish this today, and you should to double-check the numbers.",
+          "corrected": "He must be able to finish this today, and you should double-check the numbers.",
+          "why_bn": "দুটি modal একসাথে বসে না ('be able to'), এবং 'should'-এর পরে 'to' বসে না।"
+        }
+      }
+    },
+    {
+      "id": "gram-complex-sentences",
+      "cefr": "C1",
+      "area": "grammar",
+      "title": "Compound & Complex Sentences (Cohesion & Flow)",
+      "title_bn": "যৌগিক ও জটিল বাক্য (লেখা ও কথার ধারাবাহিকতা)",
+      "objective": "Link ideas smoothly using coordinating conjunctions, subordinating conjunctions, and discourse markers.",
+      "learn_en": "Compound sentences join equal ideas (and, but, so, yet). Complex sentences link a main idea with a dependent clause showing contrast (although, whereas, despite + noun), cause (since, as, due to + noun), or result (consequently, therefore). Avoid comma splices—never join two full sentences with only a comma.",
+      "learn_bn": "Compound sentence সমান গুরুত্বের দুটি ভাবকে যুক্ত করে (and, but, so)। Complex sentence কারণ, বৈপরীত্য বা ফলাফল যুক্ত করে (although, whereas, despite, since)। শুধু কমা দিয়ে দুটি পূর্ণ বাক্য যুক্ত করা (comma splice) ভুল।",
+      "examples": [
+        {
+          "en": "Although sales grew by 12%, operating costs also rose.",
+          "bn": "বিক্রি ১২% বাড়লেও পরিচালন ব্যয়ও বেড়েছে।"
+        },
+        {
+          "en": "Despite the tight deadline, the team delivered a polished product.",
+          "bn": "সময়সীমা কম থাকা সত্ত্বেও টিম একটি মানসম্মত পণ্য সরবরাহ করেছে।"
+        },
+        {
+          "en": "Our user base doubled; consequently, we expanded support hours.",
+          "bn": "আমাদের ব্যবহারকারী দ্বিগুণ হয়েছে; ফলে আমরা সাপোর্টের সময় বাড়িয়েছি।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "despite / in spite of",
+          "note": "followed by a noun phrase or -ing, NEVER a full clause with a verb."
+        },
+        {
+          "term": "whereas",
+          "note": "highlights a clear contrast between two facts."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Despite it rained, we went out.",
+          "right": "Despite the rain, we went out. / Although it rained, we went out.",
+          "why_bn": "'Despite'-এর পরে noun বসে; পূর্ণ বাক্য বসাতে 'Although' লাগে।"
+        },
+        {
+          "wrong": "Although he tried hard, but he failed.",
+          "right": "Although he tried hard, he failed.",
+          "why_bn": "'Although' ও 'but' একই বাক্যে একসাথে বসে না।"
+        }
+      ],
+      "practice": "Write one concise business paragraph combining at least three ideas using 'Although', 'Despite', and 'Consequently'.",
+      "maya_prompt": "Let's upgrade my speaking flow! Give me 3 short simple sentences and challenge me to connect them smoothly into one natural complex sentence.",
+      "quiz": [
+        {
+          "q": "Which sentence avoids the 'despite' grammar mistake?",
+          "options": [
+            "Despite he was tired, he finished.",
+            "Despite being tired, he finished.",
+            "Although being tired, he finished.",
+            "Despite of the traffic, he arrived."
+          ],
+          "answer": 1,
+          "explain": "'Despite' takes a noun phrase or gerund (-ing), not a full subject+verb clause.",
+          "explain_bn": "'Despite'-এর পর noun বা verb+ing বসে, 'of' বা পূর্ণ বাক্য নয়।"
+        },
+        {
+          "q": "Which sentence correctly uses 'Although'?",
+          "options": [
+            "Although it was late, but we continued.",
+            "Although it was late, we continued.",
+            "Although the late hour, we continued.",
+            "Although it was late; but we continued."
+          ],
+          "answer": 1,
+          "explain": "Never pair 'Although' with 'but' in the same sentence.",
+          "explain_bn": "একই বাক্যে 'Although' এবং 'but' একসাথে ব্যবহার করা ভুল।"
+        },
+        {
+          "q": "What is a 'comma splice'?",
+          "options": [
+            "Using a semicolon before 'therefore'.",
+            "Joining two independent sentences with only a comma.",
+            "Putting a comma after 'However'.",
+            "Using a colon before a list."
+          ],
+          "answer": 1,
+          "explain": "A comma splice joins two complete clauses with just a comma; use a period, semicolon, or conjunction instead.",
+          "explain_bn": "শুধু একটি কমা দিয়ে দুটি পূর্ণ বাক্য জোড়া দেওয়াকে comma splice বলে।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write one contrast sentence about remote work using 'Although' or 'Despite'.",
+          "prompt_bn": "'Although' বা 'Despite' দিয়ে রিমোট কাজ সম্পর্কে একটি বৈপরীত্যমূলক বাক্য লিখুন।",
+          "starter": "Although",
+          "keywords": [
+            "although",
+            "despite",
+            "whereas",
+            "however"
+          ],
+          "model": "Although remote work saves commuting time, teams still need clear daily check-ins.",
+          "tip_bn": "'Although'-এর পর পূর্ণ বাক্য এবং 'Despite'-এর পর noun বা -ing বসে।"
+        },
+        "dialogue_fill": {
+          "context": "Explaining both a win and a challenge in a quarterly review.",
+          "turns": [
+            {
+              "speaker": "Director",
+              "text": "How did our Q3 campaign perform?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Despite a smaller budget, sign-ups grew by 18%; consequently, we plan to repeat this channel.",
+          "keywords": [
+            "despite",
+            "although",
+            "consequently",
+            "however"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Although the project was hard, but we finished it, we celebrated together.",
+          "corrected": "Although the project was hard, we finished it; afterwards, we celebrated together.",
+          "why_bn": "'Although' ও 'but' একসাথে বসে না, এবং comma splice এড়াতে সেমিকোলন বা ফুলস্টপ ব্যবহার করুন।"
+        }
+      }
+    },
+    {
+      "id": "vocab-collocations",
+      "cefr": "B2",
+      "area": "vocab",
+      "title": "High-Impact Collocations (Natural Word Pairs)",
+      "title_bn": "কলোকেশন (ইংরেজিতে স্বাভাবিক শব্দজোড়া)",
+      "objective": "Replace awkward word-for-word translations with natural English verb-noun and adjective-noun collocations.",
+      "learn_en": "Fluent speakers don't build sentences one word at a time—they use natural word pairs called collocations. Say 'make a decision' (not 'do a decision'), 'take responsibility' (not 'make responsibility'), 'heavy rain' (not 'strong rain'), and 'meet a deadline' (not 'catch a deadline'). Learning collocations makes you sound instantly more natural.",
+      "learn_bn": "স্বাভাবিক ইংরেজি বলতে সঠিক শব্দজোড়া (collocation) জানা জরুরি। বাংলা থেকে সরাসরি অনুবাদ না করে বলুন: make a decision (do নয়), meet a deadline, heavy rain (strong নয়), take responsibility।",
+      "examples": [
+        {
+          "en": "We need to reach a consensus before Friday's meeting.",
+          "bn": "শুক্রবারের মিটিংয়ের আগে আমাদের একটি ঐকমত্যে পৌঁছাতে হবে।"
+        },
+        {
+          "en": "She made a compelling case for expanding into rural markets.",
+          "bn": "তিনি গ্রামীণ বাজারে সম্প্রসারণের পক্ষে জোরালো যুক্তি তুলে ধরেছেন।"
+        },
+        {
+          "en": "The launch generated strong interest among young professionals.",
+          "bn": "লঞ্চটি তরুণ পেশাজীবীদের মধ্যে ব্যাপক আগ্রহ তৈরি করেছে।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "meet a deadline",
+          "note": "complete work on or before the due date."
+        },
+        {
+          "term": "raise an issue",
+          "note": "bring a problem up for discussion."
+        },
+        {
+          "term": "draw a conclusion",
+          "note": "reach a logical judgment from evidence."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "We need to do a quick decision.",
+          "right": "We need to make a quick decision.",
+          "why_bn": "'decision'-এর সাথে সঠিক verb হলো 'make', 'do' নয়।"
+        },
+        {
+          "wrong": "He did a big mistake.",
+          "right": "He made a serious mistake.",
+          "why_bn": "'mistake'-এর সাথে 'make' এবং তীব্র অর্থে 'serious' বেশি স্বাভাবিক।"
+        }
+      ],
+      "practice": "Pick 5 collocations above and write one sentence for each about your work, studies, or daily life.",
+      "maya_prompt": "Let's practice collocations! Quiz me on natural make vs. do, meet vs. catch, and strong vs. heavy pairings in conversation.",
+      "quiz": [
+        {
+          "q": "Which collocation is the most natural in professional English?",
+          "options": [
+            "do a decision",
+            "make a decision",
+            "say a decision",
+            "take a decision making"
+          ],
+          "answer": 1,
+          "explain": "The standard English collocation is 'make a decision'.",
+          "explain_bn": "সঠিক স্বাভাবিক শব্দজোড়া হলো 'make a decision'।"
+        },
+        {
+          "q": "Choose the natural verb: 'Our team worked late to ___ the deadline.'",
+          "options": [
+            "catch",
+            "touch",
+            "meet",
+            "win"
+          ],
+          "answer": 2,
+          "explain": "'Meet a deadline' means finishing on time.",
+          "explain_bn": "সময়মতো কাজ শেষ করা বোঝাতে 'meet a deadline' ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which adjective naturally pairs with 'rain'?",
+          "options": [
+            "strong rain",
+            "heavy rain",
+            "big rain",
+            "powerful rain"
+          ],
+          "answer": 1,
+          "explain": "English pairs 'heavy' with rain, snow, and traffic.",
+          "explain_bn": "বৃষ্টির ক্ষেত্রে 'heavy rain' স্বাভাবিক collocation।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a workplace sentence using 'make a decision' or 'meet a deadline'.",
+          "prompt_bn": "'make a decision' বা 'meet a deadline' ব্যবহার করে একটি পেশাগত বাক্য লিখুন।",
+          "starter": "Our team worked together to",
+          "keywords": [
+            "make a decision",
+            "meet a deadline",
+            "take responsibility",
+            "reach a consensus"
+          ],
+          "model": "Our team worked together to meet the deadline without sacrificing quality.",
+          "tip_bn": "স্বাভাবিক collocation (make a decision, meet a deadline) ব্যবহার করুন।"
+        },
+        "dialogue_fill": {
+          "context": "Confirming an agreement at the end of a brainstorming meeting.",
+          "turns": [
+            {
+              "speaker": "Lead",
+              "text": "Do we have a clear path forward?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Yes, we've reached a consensus and will make a final decision by Thursday.",
+          "keywords": [
+            "consensus",
+            "decision",
+            "deadline"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Yesterday he did a big mistake, so now we must do a quick decision.",
+          "corrected": "Yesterday he made a serious mistake, so now we must make a quick decision.",
+          "why_bn": "'mistake' এবং 'decision' উভয়ের সাথেই 'make' বসে, 'do' নয়।"
+        }
+      }
+    },
+    {
+      "id": "vocab-phrasal-verbs",
+      "cefr": "B2",
+      "area": "vocab",
+      "title": "Essential Phrasal Verbs in Everyday & Work English",
+      "title_bn": "ফ্রেজাল ভার্ব (দৈনন্দিন ও কর্মক্ষেত্রের প্রাণবন্ত ইংরেজি)",
+      "objective": "Understand and use high-frequency phrasal verbs naturally in spoken and semi-formal English.",
+      "learn_en": "Phrasal verbs pair a verb with a particle (up, out, off, over) to create a new meaning. They dominate natural spoken English: 'bring up' (mention), 'follow up' (check again), 'put off' (postpone), 'figure out' (solve), 'wrap up' (finish). Know the formal single-word equivalent for academic or legal writing (e.g., 'postpone' vs. 'put off').",
+      "learn_bn": "দৈনন্দিন কথ্য ইংরেজিতে ফ্রেজাল ভার্বের ব্যবহার সবচেয়ে বেশি। যেমন: bring up (উল্লেখ করা), follow up (খোঁজ নেওয়া), put off (স্থগিত করা), figure out (সমাধান খুঁজে বের করা), wrap up (শেষ করা)। আনুষ্ঠানিক লেখায় এদের এক-শব্দের প্রতিশব্দ (যেমন postpone) ব্যবহার করুন।",
+      "examples": [
+        {
+          "en": "Let's wrap up this topic and move to the budget.",
+          "bn": "চলুন এই বিষয়টি শেষ করে বাজেটের দিকে যাই।"
+        },
+        {
+          "en": "I'll follow up with the supplier tomorrow morning.",
+          "bn": "আমি আগামীকাল সকালে সরবরাহকারীর সাথে পুনরায় যোগাযোগ করব।"
+        },
+        {
+          "en": "We still need to figure out why the upload failed.",
+          "bn": "আপলোডটি কেন ব্যর্থ হলো তা আমাদের এখনো খুঁজে বের করতে হবে।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "call off",
+          "note": "cancel completely."
+        },
+        {
+          "term": "carry out",
+          "note": "conduct a plan, test, or survey."
+        },
+        {
+          "term": "come up with",
+          "note": "think of a new idea or solution."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "We should put off the meeting to Friday (meaning cancel).",
+          "right": "Put off = postpone; Call off = cancel.",
+          "why_bn": "'put off' মানে পিছিয়ে দেওয়া, আর 'call off' মানে পুরোপুরি বাতিল করা।"
+        }
+      ],
+      "practice": "Replace five formal verbs (cancel, postpone, investigate, finish, mention) with natural phrasal verbs in a spoken update.",
+      "maya_prompt": "Let's practice phrasal verbs in a realistic workplace conversation. Use 4-5 common phrasal verbs and ask me to respond naturally using at least two of them!",
+      "quiz": [
+        {
+          "q": "What does 'put off' mean?",
+          "options": [
+            "Cancel permanently",
+            "Postpone to a later time",
+            "Agree enthusiastically",
+            "Submit early"
+          ],
+          "answer": 1,
+          "explain": "'Put off' means postpone; 'call off' means cancel.",
+          "explain_bn": "'put off' মানে স্থগিত করা বা পিছিয়ে দেওয়া।"
+        },
+        {
+          "q": "Choose the best phrasal verb: 'We need to ___ a practical solution quickly.'",
+          "options": [
+            "call off",
+            "come up with",
+            "wrap up",
+            "put out"
+          ],
+          "answer": 1,
+          "explain": "'Come up with' means generate or devise an idea or solution.",
+          "explain_bn": "'come up with' মানে নতুন আইডিয়া বা সমাধান খুঁজে বের করা।"
+        },
+        {
+          "q": "At the end of a meeting, 'Let's wrap up' means:",
+          "options": [
+            "Start from the beginning",
+            "Take a long break",
+            "Finish and summarize",
+            "Invite more guests"
+          ],
+          "answer": 2,
+          "explain": "'Wrap up' means conclude a meeting or task.",
+          "explain_bn": "'wrap up' মানে মিটিং বা কাজটি শেষ করা।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Use 'follow up', 'figure out', or 'wrap up' in a natural update sentence.",
+          "prompt_bn": "'follow up', 'figure out' বা 'wrap up' ব্যবহার করে একটি স্বাভাবিক বাক্য লিখুন।",
+          "starter": "Before we finish today,",
+          "keywords": [
+            "follow up",
+            "figure out",
+            "wrap up",
+            "come up with",
+            "put off",
+            "call off"
+          ],
+          "model": "Before we wrap up today, I'll follow up with the client on the open invoice.",
+          "tip_bn": "কথ্য ও সেমি-ফরমাল ইংরেজিতে ফ্রেজাল ভার্ব কথাকে অনেক প্রাণবন্ত করে।"
+        },
+        "dialogue_fill": {
+          "context": "A teammate can't find why the login form stopped working.",
+          "turns": [
+            {
+              "speaker": "Teammate",
+              "text": "The staging site won't load after my edit."
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Let's figure out what changed in the last commit before we call off today's demo.",
+          "keywords": [
+            "figure out",
+            "call off",
+            "put off",
+            "look into"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Let's call off the meeting to Friday (meaning postpone it).",
+          "corrected": "Let's put off the meeting until Friday.",
+          "why_bn": "'put off' = পিছিয়ে দেওয়া (postpone); 'call off' = পুরোপুরি বাতিল করা (cancel)।"
+        }
+      }
+    },
+    {
+      "id": "vocab-nuance-register",
+      "cefr": "C1",
+      "area": "vocab",
+      "title": "Synonyms, Nuance & Register (Formal vs. Casual)",
+      "title_bn": "সমার্থক শব্দ, সূক্ষ্ম অর্থভেদ ও রেজিস্টার",
+      "objective": "Choose the exact word that matches tone, precision, and audience instead of repeating basic words.",
+      "learn_en": "Synonyms rarely mean the exact same thing. 'Ask' is neutral, 'request' is formal, 'demand' sounds aggressive, and 'inquire' is polite and distant. Similarly, 'cheap' can sound negative (poor quality), while 'affordable' or 'cost-effective' sounds positive and professional. Choosing the right register is a hallmark of C1/C2 proficiency.",
+      "learn_bn": "সমার্থক শব্দের অর্থ কখনোই শতভাগ এক হয় না। 'cheap' শব্দে কখনো নেতিবাচক ভাব থাকে, কিন্তু 'affordable' বা 'cost-effective' ইতিবাচক ও পেশাদার। পরিস্থিতি অনুযায়ী সঠিক টোন ও শব্দ বেছে নেওয়া উচ্চতর ইংরেজির মূল লক্ষণ।",
+      "examples": [
+        {
+          "en": "We recommend a cost-effective plan rather than a cheap shortcut.",
+          "bn": "আমরা সস্তা শর্টকাটের বদলে একটি সাশ্রয়ী ও কার্যকর পরিকল্পনার পরামর্শ দিই।"
+        },
+        {
+          "en": "I'm writing to inquire about your upcoming workshop.",
+          "bn": "আমি আপনার আসন্ন কর্মশালা সম্পর্কে জানতে লিখছি।"
+        },
+        {
+          "en": "The feedback was candid yet constructive.",
+          "bn": "মতামতটি খোলামেলা হলেও গঠনমূলক ছিল।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "affordable vs. cheap",
+          "note": "affordable = reasonably priced (positive); cheap = low-priced or low-quality."
+        },
+        {
+          "term": "stubborn vs. determined",
+          "note": "same core trait, opposite tone!"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Dear Sir, I demand you to send the brochure.",
+          "right": "Dear Sir, could you please send the brochure?",
+          "why_bn": "'demand' অত্যন্ত রূঢ় শোনায়; ভদ্র অনুরোধে 'request' বা 'could you' ব্যবহার করুন।"
+        }
+      ],
+      "practice": "Write a casual chat message and a formal email expressing the exact same request (asking a colleague for a deadline extension).",
+      "maya_prompt": "Let's practice register shifting! Give me a casual sentence and ask me to rephrase it for a formal executive email, then explain any nuance gap.",
+      "quiz": [
+        {
+          "q": "Which word has the most positive, professional connotation for a business proposal?",
+          "options": [
+            "cheap",
+            "stingy",
+            "cost-effective",
+            "worthless"
+          ],
+          "answer": 2,
+          "explain": "'Cost-effective' implies good value for money without suggesting low quality.",
+          "explain_bn": "'cost-effective' অর্থের বিপরীতে ভালো মান নির্দেশ করে।"
+        },
+        {
+          "q": "Which email phrase uses the most appropriate formal register?",
+          "options": [
+            "Hey, shoot me the invoice asap.",
+            "I demand the invoice right now.",
+            "I'm writing to inquire about the pending invoice.",
+            "Where is my money bro?"
+          ],
+          "answer": 2,
+          "explain": "'I'm writing to inquire about...' is polite, clear, and professionally neutral.",
+          "explain_bn": "পেশাদার ইমেইলের জন্য 'I'm writing to inquire about...' সবচেয়ে উপযুক্ত।"
+        },
+        {
+          "q": "Which word describes persistence positively?",
+          "options": [
+            "stubborn",
+            "obstinate",
+            "determined",
+            "difficult"
+          ],
+          "answer": 2,
+          "explain": "'Determined' conveys positive resolve; 'stubborn' carries a negative tone.",
+          "explain_bn": "'determined' ইতিবাচক দৃঢ়তা বোঝায়, আর 'stubborn' একগুঁয়েমি।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Rephrase 'Send me the price right now' into polite formal English.",
+          "prompt_bn": "'Send me the price right now' বাক্যটিকে ভদ্র ও আনুষ্ঠানিক ইংরেজিতে লিখুন।",
+          "starter": "Could you please",
+          "keywords": [
+            "could",
+            "would",
+            "inquire",
+            "request",
+            "share",
+            "send"
+          ],
+          "model": "Could you please share the current pricing details when you have a moment?",
+          "tip_bn": "কড়া আদেশের বদলে 'Could you please' বা 'I'm writing to inquire' ব্যবহার করুন।"
+        },
+        "dialogue_fill": {
+          "context": "Recommending a reasonably priced tool to your director.",
+          "turns": [
+            {
+              "speaker": "Director",
+              "text": "Is this software worth buying?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Yes, it is a cost-effective option that saves the team roughly four hours a week.",
+          "keywords": [
+            "cost-effective",
+            "affordable",
+            "reliable",
+            "value"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Dear Director, I demand a cheap and stubborn plan for our project.",
+          "corrected": "Dear Director, I'd like to propose a cost-effective and determined plan for our project.",
+          "why_bn": "'demand' রূঢ়, 'cheap' নিম্নমান বোঝাতে পারে, আর 'stubborn' নেতিবাচক।"
+        }
+      }
+    },
+    {
+      "id": "pron-word-sentence-stress",
+      "cefr": "B2",
+      "area": "listening",
+      "title": "Word Stress & Sentence Stress for Clear Meaning",
+      "title_bn": "শব্দ ও বাক্যের জোর (Word & Sentence Stress)",
+      "objective": "Place stress on the right syllable and key content words so international listeners understand you immediately.",
+      "learn_en": "English is a stress-timed language. Content words (nouns, main verbs, adjectives, negatives) get stressed, while function words (a, the, to, of, is) stay short and weak. Moving sentence stress changes the meaning: 'I didn't say HE stole it' vs. 'I didn't say he STOLE it'. Word stress also distinguishes noun vs. verb: PREsent (gift) vs. preSENT (show).",
+      "learn_bn": "ইংরেজি একটি stress-timed ভাষা। গুরুত্বপূর্ণ শব্দ (noun, main verb, adjective, not) জোর দিয়ে বলা হয়, আর ছোট শব্দ (a, the, to, of) হালকাভাবে বলা হয়। জোর বদলালে অর্থও বদলে যায়—যেমন PREsent (উপহার) বনাম preSENT (উপস্থাপন করা)।",
+      "examples": [
+        {
+          "en": "We need to DEvelop a clearer proPOsal.",
+          "bn": "আমাদের একটি আরও স্পষ্ট প্রস্তাব তৈরি করতে হবে।"
+        },
+        {
+          "en": "I specifically asked for the BLUE report, not the green one.",
+          "bn": "আমি বিশেষভাবে নীল রিপোর্টটি চেয়েছিলাম, সবুজটি নয়।"
+        },
+        {
+          "en": "That was an OBject lesson in good planning.",
+          "bn": "সেটি ভালো পরিকল্পনার একটি বাস্তব উদাহরণ ছিল।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "schwa (/ə/)",
+          "note": "the relaxed 'uh' sound in unstressed syllables (e.g., about, support)."
+        },
+        {
+          "term": "contrastive stress",
+          "note": "extra emphasis used to highlight a correction or contrast."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Stressing every syllable equally with the same loudness.",
+          "right": "Lengthen the stressed syllable and soften unstressed ones.",
+          "why_bn": "সব সিলেবলে সমান জোর দিলে ইংরেজি যান্ত্রিক শোনায় এবং বুঝতে কষ্ট হয়।"
+        }
+      ],
+      "practice": "Read the sentence 'She asked me to send the report tomorrow' four times, stressing a different word each time, and note how the meaning shifts.",
+      "maya_prompt": "Let's practice sentence stress! Give me one sentence and ask me to explain how stressing different words changes the implied meaning.",
+      "quiz": [
+        {
+          "q": "Which types of words typically receive sentence stress in English?",
+          "options": [
+            "Articles and prepositions (a, the, of)",
+            "Content words (nouns, main verbs, adjectives, negatives)",
+            "Pronouns only",
+            "Every word equally"
+          ],
+          "answer": 1,
+          "explain": "English stresses content words that carry meaning and weakens grammar/function words.",
+          "explain_bn": "ইংরেজিতে অর্থবহ মূল শব্দগুলোতেই (content words) জোর দেওয়া হয়।"
+        },
+        {
+          "q": "In 'The team wants to preSENT their REsult', which syllable is stressed in 'present' (verb)?",
+          "options": [
+            "First syllable (PRE-sent)",
+            "Second syllable (pre-SENT)",
+            "Neither syllable",
+            "Both syllables equally"
+          ],
+          "answer": 1,
+          "explain": "Two-syllable verb forms like preSENT, reCORD, and exPORT typically stress the second syllable.",
+          "explain_bn": "Verb হলে সাধারণত দ্বিতীয় সিলেবলে (pre-SENT) জোর পড়ে।"
+        },
+        {
+          "q": "Why do unstressed vowels often sound like 'uh' (/ə/)?",
+          "options": [
+            "Native speakers forget spelling",
+            "English reduces unstressed syllables to keep a natural rhythm",
+            "It only happens in British slang",
+            "It is a grammar error"
+          ],
+          "answer": 1,
+          "explain": "The schwa sound keeps speech rhythm smooth and fast.",
+          "explain_bn": "বাক্যের স্বাভাবিক ছন্দ বজায় রাখতে জোরহীন স্বরধ্বনিগুলো schwa (/ə/) হয়ে যায়।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Rewrite this sentence with the ONE word you would stress in ALL CAPS to correct a mistake: 'No, I asked for the BLUE folder.'",
+          "prompt_bn": "ভুল সংশোধন করতে কোন শব্দে জোর দেবেন তা বড় হাতের অক্ষরে (ALL CAPS) লিখে একটি বাক্য তৈরি করুন।",
+          "starter": "No, I meant",
+          "keywords": [
+            "NO",
+            "NOT",
+            "BLUE",
+            "MY",
+            "TODAY",
+            "TOMORROW",
+            "FIRST",
+            "SECOND"
+          ],
+          "model": "No, I meant we should launch on TUESDAY, not Thursday.",
+          "tip_bn": "যে শব্দটি সংশোধন বা তুলনা বোঝায়, তাতে বাড়তি জোর (contrastive stress) পড়ে।"
+        },
+        "dialogue_fill": {
+          "context": "Clarifying a misunderstood meeting time politely.",
+          "turns": [
+            {
+              "speaker": "Colleague",
+              "text": "See you at 2 PM today!"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Actually, I booked the room for 3 PM—just making sure we're aligned!",
+          "keywords": [
+            "3",
+            "actually",
+            "room",
+            "PM"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Stressing 'PRE-sent' as a verb in 'Let me PRE-sent the plan.'",
+          "corrected": "Stress the second syllable: 'Let me pre-SENT the plan.'",
+          "why_bn": "দুই সিলেবলের Noun (PRE-sent) প্রথম সিলেবলে এবং Verb (pre-SENT) দ্বিতীয় সিলেবলে জোর নেয়।"
+        }
+      }
+    },
+    {
+      "id": "pron-intonation",
+      "cefr": "B2",
+      "area": "listening",
+      "title": "Intonation, Tone & Emotional Nuance",
+      "title_bn": "ইন্টোনেশন ও স্বরের ওঠানামা (ভাব ও ভদ্রতা প্রকাশ)",
+      "objective": "Use rising, falling, and fall-rise intonation to sound engaged, polite, certain, or questioning.",
+      "learn_en": "Falling intonation (↘) signals certainty, statements, and Wh-questions ('Where do you live?↘'). Rising intonation (↗) signals yes/no questions ('Are you ready?↗') and checking understanding. Fall-rise intonation (↘↗) sounds polite or signals 'there is more to say' ('The design looks nice↘↗, but it's slow'). Flat monotone speech can accidentally sound bored or rude.",
+      "learn_bn": "কণ্ঠের ওঠানামা (intonation) অর্থ ও মনোভাব প্রকাশ করে। Falling (↘): নিশ্চিত বক্তব্য বা Wh-প্রশ্ন। Rising (↗): হ্যাঁ/না প্রশ্ন। Fall-rise (↘↗): ভদ্রতা বা অসম্পূর্ণ শর্ত ('ডিজাইনটা ভালো, তবে...')। একটানা সমান সুরে কথা বললে তা নিরানন্দ শোনাতে পারে।",
+      "examples": [
+        {
+          "en": "Excuse me, could you repeat that? (↗ polite rise)",
+          "bn": "ক্ষমা করবেন, আপনি কি এটা আবার বলবেন?"
+        },
+        {
+          "en": "We're launching on Monday. (↘ confident fall)",
+          "bn": "আমরা সোমবার লঞ্চ করছি।"
+        },
+        {
+          "en": "I agree with the goal↘↗, though not the timeline.",
+          "bn": "আমি লক্ষ্যের সাথে একমত, তবে সময়সূচির সাথে নই।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "monotone",
+          "note": "speaking at one flat pitch with no emotional variation."
+        },
+        {
+          "term": "pitch contour",
+          "note": "the overall rise-and-fall melody of a spoken phrase."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Using a steep rising pitch on every normal statement.",
+          "right": "Drop your pitch on key facts so you sound decisive and credible.",
+          "why_bn": "প্রতিটি সাধারণ বাক্যের শেষে স্বর উঁচু করলে আত্মবিশ্বাসের অভাব মনে হয়।"
+        }
+      ],
+      "practice": "Record yourself saying 'Really?' in three tones: surprised, skeptical, and genuinely interested. Replay and compare.",
+      "maya_prompt": "Let's practice intonation and tone! Coach me on sounding confident when presenting facts and polite when asking clarifying questions.",
+      "quiz": [
+        {
+          "q": "Which intonation pattern is typical for a confident statement or Wh-question?",
+          "options": [
+            "Falling intonation (↘)",
+            "Continuous flat monotone",
+            "Whispering the final word",
+            "High rising shout"
+          ],
+          "answer": 0,
+          "explain": "Falling pitch signals certainty and completion in English.",
+          "explain_bn": "নিশ্চিত বক্তব্য ও Wh-প্রশ্নে সাধারণত স্বর নিচে নামে (falling intonation)।"
+        },
+        {
+          "q": "Which intonation pattern most often signals a yes/no question?",
+          "options": [
+            "Sharp drop",
+            "Rising intonation (↗)",
+            "Silent pause only",
+            "Fast monotone"
+          ],
+          "answer": 1,
+          "explain": "Yes/no questions naturally rise at the end.",
+          "explain_bn": "হ্যাঁ/না প্রশ্নের শেষে সাধারণত স্বর ওপরে ওঠে।"
+        },
+        {
+          "q": "What does fall-rise intonation ('It looks good↘↗, ...') often signal?",
+          "options": [
+            "Total anger",
+            "Polite reservation or an upcoming 'but...'",
+            "The conversation is over",
+            "A spelling mistake"
+          ],
+          "answer": 1,
+          "explain": "Fall-rise indicates nuance, politeness, or 'there's a caveat coming'.",
+          "explain_bn": "Fall-rise সাধারণত ভদ্র দ্বিধা বা 'তবে...' জাতীয় শর্তের ইঙ্গিত দেয়।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a polite disagreement sentence where fall-rise intonation fits naturally ('It looks good, though...').",
+          "prompt_bn": "বিনীতভাবে শর্ত বা দ্বিমত বোঝাতে 'though / however / but' দিয়ে একটি বাক্য লিখুন।",
+          "starter": "The idea sounds great,",
+          "keywords": [
+            "though",
+            "however",
+            "but",
+            "yet"
+          ],
+          "model": "The idea sounds great, though we might need one extra week to test it properly.",
+          "tip_bn": "'though' বা 'but'-এর আগে সামান্য Fall-rise স্বর ভদ্রতা ও পেশাদারিত্ব প্রকাশ করে।"
+        },
+        "dialogue_fill": {
+          "context": "Checking warmly that a client understood a technical step.",
+          "turns": [
+            {
+              "speaker": "You",
+              "text": "First, click Settings and select Notifications."
+            },
+            {
+              "speaker": "You (Check-in)",
+              "text": "___"
+            }
+          ],
+          "model": "Does that make sense so far, or should I walk through it once more?",
+          "keywords": [
+            "?",
+            "sense",
+            "clear",
+            "repeat"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Using a sharp rising pitch on every fact: 'Our sales grew 12%? We hired 3 people?'",
+          "corrected": "Use a steady falling pitch on facts: 'Our sales grew 12%↘. We hired 3 people↘.'",
+          "why_bn": "নিশ্চিত তথ্যে স্বর নিচে নামালে (falling intonation) আত্মবিশ্বাস ও বিশ্বাসযোগ্যতা বাড়ে।"
+        }
+      }
+    },
+    {
+      "id": "pron-connected-speech",
+      "cefr": "C1",
+      "area": "listening",
+      "title": "Connected Speech, Fast Speech & Accent Awareness",
+      "title_bn": "যুক্ত উচ্চারণ, দ্রুত কথা ও অ্যাকসেন্ট বোঝা",
+      "objective": "Decode natural fast English by recognizing linking, contractions, reductions, and global accent differences.",
+      "learn_en": "In real conversations, English words blend together: consonant-to-vowel linking ('turn it off' sounds like 'tur-ni-toff'), contractions ('we'd have' → 'we'd've'), and weak forms ('going to' → 'gonna', 'want to' → 'wanna' in casual speech). Recognizing these patterns improves listening speed far more than memorizing word lists—and helps you follow British, American, South Asian, and global accents comfortably.",
+      "learn_bn": "বাস্তব দ্রুত ইংরেজিতে শব্দগুলো আলাদা না থেকে জুড়ে যায় (যেমন 'turn it off' → 'tur-ni-toff')। এই যুক্ত উচ্চারণ (connected speech) এবং সংক্ষিপ্ত রূপগুলো চিনলে যেকোনো দ্রুত কথা ও বিভিন্ন দেশের অ্যাকসেন্ট সহজে বোঝা যায়।",
+      "examples": [
+        {
+          "en": "Check it out → sounds like 'che-ki-tout'.",
+          "bn": "দ্রুত উচ্চারণে শেষের ব্যঞ্জন পরের স্বরধ্বনির সাথে মিশে যায়।"
+        },
+        {
+          "en": "What do you mean? → 'Whaddaya mean?' (casual listening recognition).",
+          "bn": "অনানুষ্ঠানিক দ্রুত কথাবার্তায় এমন সংক্ষিপ্ত রূপ শোনা স্বাভাবিক।"
+        },
+        {
+          "en": "We should have left earlier → 'We should've left earlier.'",
+          "bn": "'should have' স্বাভাবিক কথায় 'should've' শোনায়।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "linking",
+          "note": "smoothly connecting the end of one word to the start of the next."
+        },
+        {
+          "term": "weak form",
+          "note": "shortened, unstressed pronunciation of words like 'and', 'of', 'for', 'to'."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Writing 'gonna' or 'wanna' in formal emails.",
+          "right": "Recognize them when listening, use 'going to' / 'want to' in writing.",
+          "why_bn": "শোনার ক্ষেত্রে বোঝা জরুরি, কিন্তু আনুষ্ঠানিক লেখায় সর্বদা পূর্ণ রূপ ব্যবহার করুন।"
+        }
+      ],
+      "practice": "Listen to a 60-second English podcast clip at normal speed, write down 3 phrases that sounded blended together, and repeat them aloud smoothly.",
+      "maya_prompt": "Let's train my listening and connected speech! Give me 3 natural fast-speech phrases and ask me to spot the linking sounds and write their formal versions.",
+      "quiz": [
+        {
+          "q": "Why does 'turn it off' sound like 'tur-ni-toff' in natural speech?",
+          "options": [
+            "Speakers are careless",
+            "Consonant-to-vowel linking blends adjacent words smoothly",
+            "It is an outdated rule",
+            "Only used in song lyrics"
+          ],
+          "answer": 1,
+          "explain": "Linking final consonants to initial vowels creates smooth English rhythm.",
+          "explain_bn": "ব্যঞ্জনধ্বনি পরের স্বরধ্বনির সাথে জুড়ে গিয়ে সাবলীল ছন্দ তৈরি করে।"
+        },
+        {
+          "q": "Where is it appropriate to write 'gonna' and 'wanna'?",
+          "options": [
+            "In a job cover letter",
+            "In an academic essay",
+            "In informal dialogue/speech recognition only, NOT formal writing",
+            "In legal contracts"
+          ],
+          "answer": 2,
+          "explain": "Informal spoken reductions should never appear in formal written communication.",
+          "explain_bn": "অনানুষ্ঠানিক কথ্য রূপ শুধু শোনার ও ঘরোয়া কথার জন্য; আনুষ্ঠানিক লেখায় নয়।"
+        },
+        {
+          "q": "What is the best strategy for understanding unfamiliar English accents?",
+          "options": [
+            "Stop listening immediately",
+            "Focus on stressed keywords, context, and recurring sound patterns",
+            "Translate every single word slowly",
+            "Speak louder"
+          ],
+          "answer": 1,
+          "explain": "Content keywords and context bridge regional vowel and consonant differences.",
+          "explain_bn": "মূল জোরযুক্ত শব্দ ও প্রসঙ্গ বুঝলে বিভিন্ন অ্যাকসেন্ট সহজে ধরা যায়।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Convert this casual spoken phrase into formal written English: 'We're gonna check it out tomorrow.'",
+          "prompt_bn": "কথ্য সংক্ষিপ্ত বাক্যটিকে আনুষ্ঠানিক লিখিত ইংরেজিতে রূপান্তর করুন।",
+          "starter": "We are going to",
+          "keywords": [
+            "going to",
+            "review",
+            "tomorrow"
+          ],
+          "model": "We are going to review it tomorrow.",
+          "tip_bn": "শোনার সময় 'gonna' চিনুন, কিন্তু ইমেইল বা রিপোর্টে সর্বদা 'going to' লিখুন।"
+        },
+        "dialogue_fill": {
+          "context": "A teammate speaks very fast on a call and you miss one phrase.",
+          "turns": [
+            {
+              "speaker": "Colleague",
+              "text": "We'd've shipped it already if the API hadn't timed out."
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Sorry, could you repeat that part slightly more slowly? I want to make sure I got the reason right.",
+          "keywords": [
+            "repeat",
+            "slowly",
+            "sorry",
+            "could"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Hi Sir, I wanna send the file today because we gotta finish it.",
+          "corrected": "Hi Sir, I would like to send the file today because we need to finish it.",
+          "why_bn": "'wanna' এবং 'gotta' কথ্য রূপ; আনুষ্ঠানিক যোগাযোগে 'would like to' / 'need to' ব্যবহার করুন।"
+        }
+      }
+    },
+    {
+      "id": "speak-public-speaking",
+      "cefr": "C2",
+      "area": "speaking",
+      "title": "Public Speaking & Executive Stage Presence",
+      "title_bn": "পাবলিক স্পিকিং ও আত্মবিশ্বাসী উপস্থাপনা",
+      "objective": "Open strongly, pace your voice, use strategic pauses, and command Q&A sessions with clarity and composure.",
+      "learn_en": "Memorable public speaking relies on structure and pacing—not memorized scripts. Open with a hook (question, startling fact, or brief story). Signal transitions clearly ('First...', 'Turning now to...'). Pause for 2 seconds after key points so the audience absorbs them. In Q&A, acknowledge the question, answer concisely in 30–60 seconds, and bridge back to your core message.",
+      "learn_bn": "প্রভাবশালী পাবলিক স্পিকিং মুখস্থ স্ক্রিপ্ট নয়, বরং স্পষ্ট কাঠামো ও গতির ওপর নির্ভর করে। শুরু করুন একটি আকর্ষণীয় প্রশ্ন বা ছোট গল্প দিয়ে। গুরুত্বপূর্ণ কথার পর ২ সেকেন্ড থামুন। প্রশ্নোত্তর পর্বে সংক্ষিপ্ত ও স্পষ্ট উত্তর দিন।",
+      "examples": [
+        {
+          "en": "Let me start with a quick question: how many hours did we lose last month to unclear handoffs?",
+          "bn": "একটি ছোট প্রশ্ন দিয়ে শুরু করি: অস্পষ্ট সমন্বয়ের কারণে গত মাসে আমরা কত ঘণ্টা হারিয়েছি?"
+        },
+        {
+          "en": "That's a fair concern. Let me address the cost first, then the timeline.",
+          "bn": "এটি একটি যুক্তিসঙ্গত প্রশ্ন। আমি আগে খরচের বিষয়টি বলি, তারপর সময়সূচি।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "hook",
+          "note": "an engaging opening line that grabs attention in the first 10 seconds."
+        },
+        {
+          "term": "signposting",
+          "note": "verbal cues that guide listeners through your structure."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Filling every silence with 'um', 'uh', or 'you know'.",
+          "right": "Replace filler words with a calm 1–2 second silent pause.",
+          "why_bn": "নীরব বিরতি বক্তাকে আরও আত্মবিশ্বাসী ও পরিপক্ব দেখায়।"
+        }
+      ],
+      "practice": "Deliver a 90-second talk on one topic you know well: Hook → 2 Key Points → Pause → Clear Takeaway.",
+      "maya_prompt": "Let's practice public speaking! Ask me to give a 60-second opening pitch with a hook and signposting, then act as a tough Q&A audience member.",
+      "quiz": [
+        {
+          "q": "What is the most effective replacement for filler words like 'um' and 'uh'?",
+          "options": [
+            "Speaking twice as fast",
+            "A calm 1–2 second silent pause",
+            "Reading directly off slides",
+            "Apologizing repeatedly"
+          ],
+          "answer": 1,
+          "explain": "A purposeful pause sounds confident and gives listeners time to process.",
+          "explain_bn": "নীরব বিরতি বক্তাকে আত্মবিশ্বাসী দেখায় এবং শ্রোতাদের বোঝার সময় দেয়।"
+        },
+        {
+          "q": "What is 'signposting' in a presentation?",
+          "options": [
+            "Pointing randomly at the ceiling",
+            "Using clear transition phrases like 'First', 'Moving on to', 'To sum up'",
+            "Using only images without words",
+            "Repeating the title ten times"
+          ],
+          "answer": 1,
+          "explain": "Signposting helps listeners follow the structure effortlessly.",
+          "explain_bn": "ট্রানজিশন ফ্রেজ ব্যবহার করে শ্রোতাদের কাঠামোটি সহজে অনুসরণ করতে সাহায্য করা।"
+        },
+        {
+          "q": "How should you handle a challenging Q&A question?",
+          "options": [
+            "Argue defensively",
+            "Acknowledge it calmly, answer concisely, and connect to your core point",
+            "Ignore it and leave the stage",
+            "Guess fake statistics"
+          ],
+          "answer": 1,
+          "explain": "Composure, brevity, and honesty build instant credibility.",
+          "explain_bn": "শান্তভাবে প্রশ্নটি স্বীকার করে সংক্ষিপ্ত ও সৎ উত্তর দেওয়া পেশাদারিত্বের পরিচয়।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a 1-sentence opening HOOK for a presentation about learning English confidently.",
+          "prompt_bn": "আত্মবিশ্বাসের সাথে ইংরেজি শেখার ওপর একটি প্রেজেন্টেশনের আকর্ষণীয় শুরুর লাইন (hook) লিখুন।",
+          "starter": "Imagine",
+          "keywords": [
+            "?",
+            "imagine",
+            "how many",
+            "every"
+          ],
+          "model": "Imagine walking into your next interview knowing every sentence you speak is clear and natural.",
+          "tip_bn": "প্রশ্ন, ছোট গল্প বা 'Imagine...' দিয়ে শুরু করলে শ্রোতারা প্রথম ১০ সেকেন্ডেই মনোযোগী হন।"
+        },
+        "dialogue_fill": {
+          "context": "A tough audience member questions your data during Q&A.",
+          "turns": [
+            {
+              "speaker": "Audience",
+              "text": "How do we know this plan will work for smaller teams?"
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "That's a fair question. We piloted it with a four-person team first, and it cut review time by 25%.",
+          "keywords": [
+            "question",
+            "pilot",
+            "team",
+            "because",
+            "fair"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "Um, okay, so, like, today I will, uh, maybe talk about sales.",
+          "corrected": "Good morning. Today I will share three ways we can improve quarterly sales.",
+          "why_bn": "Filler words ('um', 'uh', 'like') বাদ দিয়ে স্পষ্ট signposting ব্যবহার করুন।"
+        }
+      }
+    },
+    {
+      "id": "write-essay-structure",
+      "cefr": "B2",
+      "area": "writing",
+      "title": "Structured Paragraph & Essay Writing",
+      "title_bn": "গঠনমূলক অনুচ্ছেদ ও রচনা (Essay) লিখন",
+      "objective": "Organize clear, cohesive essays with a strong thesis statement, PEEL body paragraphs, and a decisive conclusion.",
+      "learn_en": "Every strong academic or professional essay follows a predictable logic. Introduction: context + clear thesis (your central claim). Body paragraphs (PEEL): Point (topic sentence), Evidence (data/example), Explanation (why it matters), Link (connect back to thesis). Conclusion: restate the thesis in fresh words + key implication. Never introduce brand-new arguments in the conclusion.",
+      "learn_bn": "ভালো রচনার একটি স্পষ্ট কাঠামো থাকে। সূচনা: প্রেক্ষাপট + মূল বক্তব্য (thesis)। মূল অনুচ্ছেদ (PEEL): Point (মূল কথা), Evidence (প্রমাণ/উদাহরণ), Explanation (ব্যাখ্যা), Link (মূল বক্তব্যের সাথে সংযোগ)। উপসংহার: নতুন যুক্তি না এনে মূল কথাটি নতুন ভাষায় সারাংশ করা।",
+      "examples": [
+        {
+          "en": "Remote work improves retention; however, it requires deliberate team communication.",
+          "bn": "রিমোট কাজ কর্মী ধরে রাখতে সাহায্য করে; তবে এর জন্য সচেতন টিম যোগাযোগ প্রয়োজন।"
+        },
+        {
+          "en": "In summary, investing in structured onboarding reduces both errors and early turnover.",
+          "bn": "সংক্ষেপে, সুসংগঠিত অনবোর্ডিংয়ে বিনিয়োগ ভুল এবং কর্মী ছেড়ে যাওয়ার হার উভয়ই কমায়।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "thesis statement",
+          "note": "one concise sentence expressing the main claim of the entire essay."
+        },
+        {
+          "term": "topic sentence",
+          "note": "the opening sentence that states the focus of one paragraph."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Introducing a completely new major point in the final paragraph.",
+          "right": "Keep new evidence inside body paragraphs and synthesize in the conclusion.",
+          "why_bn": "উপসংহারে নতুন যুক্তি দিলে রচনার ভারসাম্য নষ্ট হয়।"
+        }
+      ],
+      "practice": "Draft one 4-sentence PEEL paragraph answering: 'Why is structured speaking practice more effective than passive reading alone?'",
+      "maya_prompt": "Let's practice essay planning! Give me a topic and help me build a strong thesis statement and two PEEL topic sentences.",
+      "quiz": [
+        {
+          "q": "What does the 'E' stand for in the PEEL paragraph method?",
+          "options": [
+            "Exit & Emotion",
+            "Evidence & Explanation",
+            "Energy & End",
+            "Edit & Erase"
+          ],
+          "answer": 1,
+          "explain": "PEEL stands for Point, Evidence, Explanation, and Link.",
+          "explain_bn": "PEEL মানে Point, Evidence, Explanation এবং Link।"
+        },
+        {
+          "q": "What belongs in a strong conclusion?",
+          "options": [
+            "Three brand-new arguments",
+            "A fresh restatement of the thesis and key takeaway",
+            "An apology for weak writing",
+            "Random unrelated quotes"
+          ],
+          "answer": 1,
+          "explain": "Conclusions synthesize existing points without introducing new claims.",
+          "explain_bn": "উপসংহারে মূল বক্তব্যকে নতুন ভাষায় সংক্ষেপ করা হয়; নতুন যুক্তি যোগ করা হয় না।"
+        },
+        {
+          "q": "What is the role of a thesis statement?",
+          "options": [
+            "To list page numbers",
+            "To state the essay's central argument clearly in one sentence",
+            "To greet the reader casually",
+            "To replace the title"
+          ],
+          "answer": 1,
+          "explain": "The thesis anchors the reader on your exact position and direction.",
+          "explain_bn": "থিসিস স্টেটমেন্ট পুরো রচনার মূল যুক্তি স্পষ্টভাবে তুলে ধরে।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a clear one-sentence thesis statement stating your view on daily speaking practice.",
+          "prompt_bn": "প্রতিদিন কথা বলার অনুশীলনের গুরুত্ব নিয়ে একটি স্পষ্ট thesis statement লিখুন।",
+          "starter": "Consistent daily speaking practice",
+          "keywords": [
+            "because",
+            "improves",
+            "helps",
+            "builds",
+            "essential"
+          ],
+          "model": "Consistent daily speaking practice builds real fluency faster than passive reading because it trains spontaneous recall.",
+          "tip_bn": "ভালো thesis-এ আপনার মূল দাবি এবং সংক্ষিপ্ত কারণ এক বাক্যে থাকে।"
+        },
+        "dialogue_fill": {
+          "context": "Writing a concluding sentence that synthesizes (no brand-new claims).",
+          "turns": [
+            {
+              "speaker": "Paragraph cue",
+              "text": "You argued that clear writing saves time and builds trust."
+            },
+            {
+              "speaker": "Conclusion",
+              "text": "___"
+            }
+          ],
+          "model": "In summary, prioritizing clear communication strengthens both team efficiency and client trust.",
+          "keywords": [
+            "summary",
+            "overall",
+            "therefore",
+            "conclusion",
+            "trust",
+            "clear"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "In conclusion, clear emails are helpful. Also, my cousin bought a new bike yesterday.",
+          "corrected": "In conclusion, clear emails reduce confusion and save teams significant time every week.",
+          "why_bn": "উপসংহারে অপ্রাসঙ্গিক বা নতুন যুক্তি না এনে মূল বক্তব্য সংক্ষেপে তুলে ধরুন।"
+        }
+      }
+    },
+    {
+      "id": "write-argumentative",
+      "cefr": "C2",
+      "area": "writing",
+      "title": "Argumentative Writing & Counter-Arguments",
+      "title_bn": "যুক্তিমূলক লিখন ও পাল্টা যুক্তির খণ্ডন",
+      "objective": "Persuade critical readers by acknowledging opposing views fairly and refuting them with logic and evidence.",
+      "learn_en": "Strong argumentative writing earns trust by engaging with counter-arguments instead of ignoring them. Use a 3-step rebuttal: (1) Concede fairly ('Critics rightly point out that...'), (2) Pivot ('However, recent evidence shows...'), (3) Refute with proof ('...meaning the long-term benefit outweighs the upfront cost'). Pair precision with calm, objective language.",
+      "learn_bn": "শক্তিশালী যুক্তিমূলক লেখায় বিরোধী মতকে এড়িয়ে না গিয়ে যুক্তির মাধ্যমে খণ্ডন করা হয়। তিনটি ধাপ: (১) ন্যায্যভাবে স্বীকার করা ('অনেকে ঠিকই বলেন যে...'), (২) ঘুরিয়ে আনা ('তবে সাম্প্রতিক তথ্য দেখায়...'), এবং (৩) প্রমাণ দিয়ে খণ্ডন করা।",
+      "examples": [
+        {
+          "en": "While automation reduces certain entry-level tasks, it simultaneously expands demand for analytical oversight.",
+          "bn": "অটোমেশন কিছু প্রাথমিক কাজ কমালেও একই সাথে বিশ্লেষণাত্মক তদারকির চাহিদা বাড়ায়।"
+        },
+        {
+          "en": "Admittedly, initial training takes time; nevertheless, teams recover that investment within a quarter.",
+          "bn": "এটি সত্য যে প্রাথমিক প্রশিক্ষণে সময় লাগে; তবুও টিম এক প্রান্তিকের মধ্যেই সেই বিনিয়োগ ফিরে পায়।"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "counter-argument",
+          "note": "an opposing viewpoint raised against your thesis."
+        },
+        {
+          "term": "rebuttal",
+          "note": "your reasoned, evidence-backed response to a counter-argument."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "Dismissing opposing views with insults ('That idea is stupid').",
+          "right": "Use neutral academic phrasing ('This concern overlooks...').",
+          "why_bn": "আক্রমণাত্মক ভাষা যুক্তির বিশ্বাসযোগ্যতা নষ্ট করে।"
+        }
+      ],
+      "practice": "Write one 3-sentence concession + rebuttal paragraph defending a workplace or educational policy you believe in.",
+      "maya_prompt": "Let's debate! Pick a modern topic (AI in education or remote work), challenge my argument with a strong counter-argument, and coach my rebuttal.",
+      "quiz": [
+        {
+          "q": "Why should a strong argumentative essay include a counter-argument?",
+          "options": [
+            "To confuse the reader",
+            "To prove fairness and strengthen credibility through logical rebuttal",
+            "To make the word count longer",
+            "Because English requires two opposite conclusions"
+          ],
+          "answer": 1,
+          "explain": "Addressing opposing views fairly makes your argument more persuasive.",
+          "explain_bn": "বিরোধী মত ন্যায্যভাবে আলোচনা ও খণ্ডন করলে যুক্তি আরও বিশ্বাসযোগ্য হয়।"
+        },
+        {
+          "q": "Which transition smoothly pivots from a concession to your rebuttal?",
+          "options": [
+            "And also",
+            "Nevertheless / However",
+            "For example",
+            "In addition"
+          ],
+          "answer": 1,
+          "explain": "Contrast transitions like 'However' and 'Nevertheless' introduce the pivot cleanly.",
+          "explain_bn": "'Nevertheless' বা 'However' পাল্টা যুক্তিতে যাওয়ার সঠিক সংযোগ শব্দ।"
+        },
+        {
+          "q": "Which tone is most effective in executive or academic arguments?",
+          "options": [
+            "Emotional and insulting",
+            "Objective, measured, and evidence-backed",
+            "Vague and apologetic",
+            "Overly sarcastic"
+          ],
+          "answer": 1,
+          "explain": "Evidence and calm precision persuade skeptical readers far better than emotion.",
+          "explain_bn": "তথ্যভিত্তিক ও শান্ত যুক্তিই পাঠককে সবচেয়ে বেশি প্রভাবিত করে।"
+        }
+      ],
+      "interactive": {
+        "sentence_build": {
+          "prompt": "Write a 1–2 sentence concession + rebuttal defending AI tools in language learning.",
+          "prompt_bn": "ভাষা শিক্ষায় AI টুলসের পক্ষে একটি concession (স্বীকার) ও rebuttal (পাল্টা যুক্তি) লিখুন।",
+          "starter": "While some worry that",
+          "keywords": [
+            "while",
+            "although",
+            "however",
+            "nevertheless",
+            "yet"
+          ],
+          "model": "While some worry that AI replaces human judgment, used properly it gives learners unlimited safe speaking practice between real conversations.",
+          "tip_bn": "আগে বিরোধী মতটি ন্যায্যভাবে স্বীকার করুন, তারপর 'however / yet' দিয়ে যুক্তিপূর্ণ উত্তর দিন।"
+        },
+        "dialogue_fill": {
+          "context": "Responding diplomatically to a skeptical board member.",
+          "turns": [
+            {
+              "speaker": "Board Member",
+              "text": "Training the whole team feels expensive right now."
+            },
+            {
+              "speaker": "You",
+              "text": "___"
+            }
+          ],
+          "model": "Admittedly, the upfront cost is real; nevertheless, reducing onboarding errors saves far more within two quarters.",
+          "keywords": [
+            "admittedly",
+            "however",
+            "nevertheless",
+            "although",
+            "saves",
+            "cost"
+          ]
+        },
+        "paragraph_fix": {
+          "flawed": "That idea is totally stupid and only lazy people disagree with me.",
+          "corrected": "That concern is understandable; however, the evidence suggests the benefits outweigh the risks.",
+          "why_bn": "ব্যক্তিগত আক্রমণের বদলে শান্ত, তথ্যভিত্তিক ও নিরপেক্ষ ভাষা যুক্তিকে শক্তিশালী করে।"
+        }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scn-job-interview",
+      "cefr": "B2",
+      "type": "Interview",
+      "title": "Simulated Job Interview — Tell Me About a Challenge",
+      "title_bn": "মক জব ইন্টারভিউ — একটি চ্যালেঞ্জিং অভিজ্ঞতা বলুন",
+      "prompt": "An interviewer asks: 'Tell me about a time you solved a difficult problem under a tight deadline.' Answer using STAR (Situation, Task, Action, Result).",
+      "model": "During our product launch, our designer fell ill two days before the deadline (Situation). I needed to keep the presentation on track (Task), so I coordinated with two teammates to simplify the deck and focus on core metrics (Action). We delivered on time and received positive client feedback (Result).",
+      "rubric": [
+        "Briefly describe the context (Situation)",
+        "Explain your specific action",
+        "Share a concrete result",
+        "Keep tone calm and confident"
+      ],
+      "keywords": [
+        "situation",
+        "because",
+        "so",
+        "result",
+        "helped",
+        "completed",
+        "deadline",
+        "team",
+        "solved",
+        "client"
+      ],
+      "maya_prompt": "Please run a realistic B2 job interview roleplay with me. Ask me 'Tell me about a time you solved a difficult problem under a tight deadline', listen for STAR structure, then ask one sharp follow-up question."
+    },
+    {
+      "id": "scn-email-rewrite",
+      "cefr": "B2",
+      "type": "Writing",
+      "title": "Professional Email — Polite Delay Notice",
+      "title_bn": "পেশাদার ইমেইল — সময় বাড়ানোর ভদ্র অনুরোধ",
+      "prompt": "Rewrite this blunt message into a polite, clear email: 'Hi, I can't send the report today. I am busy. I will give it next week.'",
+      "model": "Dear [Name], I apologize for the delay, but I need a bit more time to finalize the report accurately. I will share the completed version by Tuesday at 11 AM. Thank you for your patience and understanding.",
+      "rubric": [
+        "Acknowledge the delay politely",
+        "Give a specific new delivery date",
+        "Keep tone calm and professional",
+        "No blaming or overly casual language"
+      ],
+      "keywords": [
+        "sorry",
+        "apologize",
+        "delay",
+        "thank",
+        "share",
+        "send",
+        "by",
+        "tuesday",
+        "monday",
+        "friday",
+        "time"
+      ],
+      "maya_prompt": "Help me practice writing a polite delay email verbally! Ask me to explain why a report is late and give a new exact time without sounding defensive."
+    },
+    {
+      "id": "scn-conflict-res",
+      "cefr": "C1",
+      "type": "Problem-Solving",
+      "title": "Workplace Conflict — Two Teammates Disagree",
+      "title_bn": "কর্মক্ষেত্রের মতবিরোধ সমাধান",
+      "prompt": "Two colleagues argue in a meeting over scope vs. speed. Write what you would say to de-escalate and guide them toward a shared decision.",
+      "model": "I appreciate both perspectives—speed matters for the client, and quality protects our reputation. Could we list the two must-have items for Friday's release and schedule the remaining features for next week?",
+      "rubric": [
+        "Validate both sides neutrally",
+        "Avoid blaming either person",
+        "Propose a practical compromise",
+        "Use diplomatic modals (could / would)"
+      ],
+      "keywords": [
+        "both",
+        "understand",
+        "appreciate",
+        "could",
+        "compromise",
+        "focus",
+        "together",
+        "friday",
+        "priority",
+        "quality"
+      ],
+      "maya_prompt": "Let's roleplay a C1 workplace conflict resolution call. Play a frustrated colleague insisting on shipping fast while I try to balance quality and speed diplomatically."
+    },
+    {
+      "id": "scn-exec-pitch",
+      "cefr": "C2",
+      "type": "Presentation",
+      "title": "60-Second Executive Pitch",
+      "title_bn": "৬০ সেকেন্ডের এক্সিকিউটিভ পিচ",
+      "prompt": "Pitch a new English-training initiative to leadership in 3–4 sentences: Hook → Business Problem → Proposed Solution → Expected Outcome.",
+      "model": "Every unclear client email costs our team hours of rework. By running a focused 15-minute daily English practice program for six weeks, we can strengthen writing clarity and speaking confidence—reducing revision cycles and improving customer satisfaction.",
+      "rubric": [
+        "Start with a clear business hook",
+        "State the solution concisely",
+        "Connect to a measurable outcome",
+        "Zero filler words"
+      ],
+      "keywords": [
+        "problem",
+        "cost",
+        "hours",
+        "program",
+        "improve",
+        "reduce",
+        "result",
+        "outcome",
+        "save",
+        "growth"
+      ],
+      "maya_prompt": "Act as a busy executive listening to my 60-second pitch. After I finish, challenge me with one realistic ROI question and coach my conciseness."
+    },
+    {
+      "id": "scn-client-empathy",
+      "cefr": "B2",
+      "type": "Roleplay",
+      "title": "Customer Escalation — Empathy & Action Plan",
+      "title_bn": "গ্রাহকের অভিযোগ — সহানুভূতি ও সমাধান পরিকল্পনা",
+      "prompt": "An angry customer says: 'My order arrived damaged and nobody replied to my message!' Write your calm, helpful first response.",
+      "model": "I'm truly sorry your order arrived damaged and that we didn't respond sooner—that's frustrating. I'm taking ownership of this now: I'll arrange a free replacement today and send you the tracking number within an hour.",
+      "rubric": [
+        "Show genuine empathy first",
+        "Avoid excuses",
+        "State the exact next action",
+        "Commit to a clear timeline"
+      ],
+      "keywords": [
+        "sorry",
+        "understand",
+        "replacement",
+        "today",
+        "hour",
+        "help",
+        "resolve",
+        "fix",
+        "immediately"
+      ],
+      "maya_prompt": "Play an upset customer whose order arrived damaged. Let me practice de-escalating with empathy, ownership, and a clear action timeline."
+    },
+    {
+      "id": "scn-negotiation",
+      "cefr": "C1",
+      "type": "Negotiation",
+      "title": "Price & Scope Negotiation",
+      "title_bn": "মূল্য ও কাজের পরিধি নিয়ে সমঝোতা",
+      "prompt": "A client asks for a 20% discount while keeping the full scope. Respond professionally to protect value while keeping the relationship warm.",
+      "model": "We'd love to work with you within your target budget. Rather than cutting our core quality, could we adjust the initial scope to the top three deliverables now and add phase two next quarter?",
+      "rubric": [
+        "Stay collaborative and respectful",
+        "Protect value without saying a harsh 'No'",
+        "Offer a constructive trade-off (price ↔ scope)"
+      ],
+      "keywords": [
+        "budget",
+        "scope",
+        "value",
+        "could",
+        "phase",
+        "option",
+        "quality",
+        "work",
+        "together",
+        "adjust"
+      ],
+      "maya_prompt": "Let's roleplay a C1 price negotiation. You are a client pushing for a 20% discount on full scope; coach me on trading scope instead of cutting value."
+    }
+  ]
+}
